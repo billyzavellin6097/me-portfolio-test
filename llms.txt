@@ -46,7 +46,7 @@ Verification portal: https://3dexperience.virtualtester.com/
 4. **Revopoint POP3 Turntable & SKPI CAD Support** (2026) — ASLAB 3D Printing initiative producing FDM rotary rings (`scanner-turntable.stl`), filament planning, and SKPI CAD mentoring (CSWA-MD & CSWPA-Sheet Metal).
 
 ## Live Interactive `.STL` 3D Models (4)
-- `assets/models/take-up-gear.stl` (120 KB) — Take-Up Gear from the 7-component Reverse Engineering study (Revopoint → SOLIDWORKS → STL).
+- `assets/models/eco-crush-assy.stl` (2.6 MB) — Full SOLIDWORKS mechanical assembly (`Assem Press Botol`) of the Eco-Crush manual bottle & can crusher.
 - `assets/models/arduino-case.stl` (668 KB) — Standalone Arduino UNO R3 FDM lower enclosure for the PID Egg Incubator controller.
-- `assets/models/console-panel.stl` (473 KB) — Front control console HMI housing (16×2 LCD & 4×4 keypad) for the PID Egg Incubator.
-- `assets/models/scanner-turntable.stl` (139 KB) — Revopoint POP3 rotary turntable inner ring produced for the ASLAB 3D Printing lab.
+- `assets/models/inkubator-assy-v3.stl` (3.7 MB) — Complete V3 PID Egg Incubator parametric assembly (`ASSEMBLY_inkubator.step` exported via CadQuery).
+- `assets/models/velg-gokart-ring5.stl` (460 KB) — Ring-5 Go-Kart wheel rim SOLIDWORKS CAD redesign from the MecAgent workflow.

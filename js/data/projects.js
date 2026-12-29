@@ -22,7 +22,7 @@ export const FEATURED_PROJECTS = [
     coverImage: './assets/img/eco-crush-cad.jpg',
     hasLive3dCover: false,
     hasOngoingPlaceholder: false,
-    cadModelId: null,
+    cadModelId: 'eco-crush-assy',
     skillIds: [
       'solidworks',
       'gdt-drafting',
@@ -101,7 +101,7 @@ export const FEATURED_PROJECTS = [
     coverImage: './assets/img/gokart-metallography.jpg',
     hasLive3dCover: false,
     hasOngoingPlaceholder: false,
-    cadModelId: null,
+    cadModelId: 'velg-gokart-ring5',
     skillIds: ['solidworks', 'failure-analysis', 'metallography', 'engineering-calc'],
     tools: ['SOLIDWORKS', 'OES Spectrometry', 'Micro-Vickers', 'Optical Metallography', 'ISO 5807'],
     metrics: [
@@ -184,9 +184,9 @@ export const FEATURED_PROJECTS = [
       id: 'Studi RE dua skala yang memadukan arsitektur FFMP dengan rekonstruksi Scan 3D Revopoint → SolidWorks → FDM.'
     },
     coverImage: null,
-    hasLive3dCover: true,
+    hasLive3dCover: false,
     hasOngoingPlaceholder: false,
-    cadModelId: 'take-up-gear',
+    cadModelId: null,
     skillIds: [
       'solidworks',
       'gdt-drafting',
@@ -243,7 +243,7 @@ export const FEATURED_PROJECTS = [
     coverImage: './assets/img/pid-wiring.jpg',
     hasLive3dCover: false,
     hasOngoingPlaceholder: false,
-    cadModelId: 'arduino-case',
+    cadModelId: 'inkubator-assy-v3',
     skillIds: [
       'solidworks',
       'dfm-assembly',
@@ -420,7 +420,7 @@ export const SUPPORTING_PROJECTS = [
       id: 'Cincin dalam/luar cetak FDM untuk turntable pemindai 3D laboratorium, perencanaan filamen produksi massal, dan pendampingan SKPI (CSWA-MD & CSWPA-Sheet Metal).'
     },
     coverImage: null,
-    cadModelId: 'scanner-turntable',
+    cadModelId: null,
     skillIds: [
       'solidworks',
       'dfm-assembly',
@@ -436,18 +436,19 @@ export const SUPPORTING_PROJECTS = [
 
 export const CAD_MODELS = [
   {
-    id: 'take-up-gear',
-    url: './assets/models/take-up-gear.stl',
-    relatedProjectSlug: 'reverse-engineering',
-    label: { en: 'Take-Up Gear (RE)', id: 'Roda Gigi Take-Up (RE)' },
-    title: { en: 'Take-Up Gear Tape Mechanism', id: 'Roda Gigi Take-Up Mekanisme Pita' },
+    id: 'eco-crush-assy',
+    url: './assets/models/eco-crush-assy.stl',
+    relatedProjectSlug: 'eco-crush',
+    label: { en: 'Eco-Crush Assy', id: 'Assy Eco-Crush' },
+    title: { en: 'Eco-Crush Bottle & Can Crusher Assembly', id: 'Assembly Mesin Press Eco-Crush' },
     description: {
-      en: 'Reverse-engineered 7-component mechanism gear acquired via Revopoint 3D scanning, Geomagic/MeshLab mesh repair, SolidWorks remodeling, and FDM validation.',
-      id: 'Roda gigi mekanisme 7 komponen hasil rekayasa ulang melalui pemindaian 3D Revopoint, perbaikan mesh Geomagic/MeshLab, remodeling SolidWorks, dan validasi cetak FDM.'
+      en: 'Full SOLIDWORKS mechanical assembly of the manual lever-press crusher (`Assem Press Botol`) designed to cut 240 ml–1.5 L plastic bottle & metal can volume by ~80%. Top 20 / Rank 14 ISC 2026 Tool Design.',
+      id: 'Assembly mekanis SOLIDWORKS lengkap alat pengepres tuas manual (`Assem Press Botol`) untuk mereduksi volume botol plastik 240 ml–1,5 L & kaleng hingga ~80%. Top 20 / Peringkat 14 ISC 2026 Tool Design.'
     },
-    sourceTag: 'REVOPOINT → SOLIDWORKS → STL',
-    defaultColor: '#38bdf8',
-    fileSizeKB: 120
+    sourceTag: 'SOLIDWORKS ASSEMBLY → STL',
+    defaultColor: '#f59e0b',
+    rotateX: 0,
+    fileSizeKB: 2621
   },
   {
     id: 'arduino-case',
@@ -460,35 +461,38 @@ export const CAD_MODELS = [
       id: 'Casing bawah cetak 3D untuk kontroler inkubator telur PID dengan dudukan baut 66,04 × 50,80 mm, bukaan USB Type-B & DC jack, serta jalur kabel umbilical.'
     },
     sourceTag: 'DFM / FDM ENCLOSURE STL',
-    defaultColor: '#f59e0b',
+    defaultColor: '#38bdf8',
+    rotateX: -Math.PI / 2,
     fileSizeKB: 668
   },
   {
-    id: 'console-panel',
-    url: './assets/models/console-panel.stl',
+    id: 'inkubator-assy-v3',
+    url: './assets/models/inkubator-assy-v3.stl',
     relatedProjectSlug: 'pid-egg-incubator',
-    label: { en: 'Control Console (PID)', id: 'Konsol Panel (PID)' },
-    title: { en: 'Incubator Front Control Console', id: 'Konsol Panel Depan Inkubator' },
+    label: { en: 'Incubator Assy V3', id: 'Assy Inkubator V3' },
+    title: { en: 'PID Egg Incubator Full Assembly (V3)', id: 'Assembly Penuh Inkubator Telur PID (V3)' },
     description: {
-      en: 'Ergonomic front interface housing designed around the 16×2 I2C LCD viewing cutout (≈66 × 18 mm) and 4×4 membrane keypad for the main electrical box.',
-      id: 'Rumah antarmuka panel depan ergonomis untuk cutout LCD 16×2 I2C (±66 × 18 mm) dan keypad membran 4×4 pada kotak kelistrikan utama.'
+      en: 'Complete V3 parametric assembly exported from STEP (`ASSEMBLY_inkubator.step`), integrating the chamber panels, aluminum/printed corner brackets, 120 mm fan, heating lamp, PSU bay, Arduino case, and front HMI console.',
+      id: 'Assembly parametrik V3 lengkap hasil ekspor STEP (`ASSEMBLY_inkubator.step`), memadukan panel boks, siku sudut, kipas 120 mm, lampu pemanas, PSU, casing Arduino, dan konsol panel depan.'
     },
-    sourceTag: 'PANEL HMI DESIGN STL',
-    defaultColor: '#cbd5e1',
-    fileSizeKB: 473
+    sourceTag: 'CADQUERY STEP V3 → STL',
+    defaultColor: '#34d399',
+    rotateX: -Math.PI / 2,
+    fileSizeKB: 3684
   },
   {
-    id: 'scanner-turntable',
-    url: './assets/models/scanner-turntable.stl',
-    relatedProjectSlug: 'aslab-3d-turntable',
-    label: { en: 'Scanner Turntable (ASLAB)', id: 'Turntable Scanner (ASLAB)' },
-    title: { en: 'Revopoint POP3 Turntable Inner Ring', id: 'Cincin Dalam Turntable Revopoint POP3' },
+    id: 'velg-gokart-ring5',
+    url: './assets/models/velg-gokart-ring5.stl',
+    relatedProjectSlug: 'gokart-failure-analysis',
+    label: { en: 'Go-Kart Rim R5', id: 'Velg Go-Kart R5' },
+    title: { en: 'Ring-5 Go-Kart Wheel Rim (MecAgent CAD)', id: 'Velg Go-Kart Ring 5 (MecAgent CAD)' },
     description: {
-      en: 'FDM-optimized inner bearing ring printed for the lab 3D-scanning rotary turntable supporting student reverse-engineering projects.',
-      id: 'Cincin dalam turntable cetak FDM untuk mendukung kegiatan praktikum dan proyek rekayasa ulang pemindaian 3D di laboratorium.'
+      en: 'Parametric SOLIDWORKS redesign of the Ring-5 Go-Kart wheel rim created with MecAgent CAD workflow following the ISO 5807 metallurgical failure investigation.',
+      id: 'Pemodelan ulang parametrik SOLIDWORKS velg Go-Kart Ring 5 menggunakan alur MecAgent CAD sebagai tindak lanjut investigasi kegagalan metalurgi ISO 5807.'
     },
-    sourceTag: 'ASLAB 3D PRINTING STL',
-    defaultColor: '#34d399',
-    fileSizeKB: 139
+    sourceTag: 'SOLIDWORKS MECAGENT → STL',
+    defaultColor: '#cbd5e1',
+    rotateX: 0,
+    fileSizeKB: 460
   }
 ];
