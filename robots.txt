@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://billyzavellin6097.github.io/me-portfolio-test/sitemap.xml

@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV / Resume — Billy Christopher Zavellin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #cbd5e1;
+      --soft: #f1f5f9;
+      --accent: #0369a1;
+      --paper: #ffffff;
+      --bg: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "IBM Plex Sans", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      font-size: 13.5px;
+      line-height: 1.48;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.25);
+    }
+
+    .toolbar-title {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: #e2e8f0;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: transparent;
+      color: #f8fafc;
+      text-decoration: none;
+      padding: 6px 13px;
+      border-radius: 5px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    .btn-primary {
+      background: #0284c7;
+      border-color: #0284c7;
+    }
+
+    .btn-primary:hover {
+      background: #0369a1;
+      border-color: #0369a1;
+    }
+
+    .sheet {
+      width: 210mm;
+      max-width: calc(100% - 24px);
+      margin: 22px auto 36px;
+      background: var(--paper);
+      padding: 16mm 16mm 14mm;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16);
+      border-top: 4px solid var(--accent);
+    }
+
+    header.resume-header {
+      border-bottom: 1.5px solid var(--ink);
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 3px;
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      margin: 0 0 7px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .contact-row a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px dotted var(--line);
+    }
+
+    .contact-row a:hover {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    .sep {
+      color: var(--line);
+    }
+
+    section {
+      margin-bottom: 13px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    section.allow-break {
+      page-break-inside: auto;
+      break-inside: auto;
+    }
+
+    h2 {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 3px;
+      margin: 0 0 8px;
+    }
+
+    p {
+      margin: 0 0 6px;
+    }
+
+    .item {
+      margin-bottom: 9px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .item-title {
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--ink);
+    }
+
+    .item-meta {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .item-sub {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+
+    .status-tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 1px 6px;
+      border-radius: 3px;
+      margin-left: 6px;
+      vertical-align: middle;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fcd34d;
+    }
+
+    ul.compact {
+      margin: 2px 0 0 16px;
+      padding: 0;
+    }
+
+    ul.compact li {
+      margin-bottom: 2px;
+      font-size: 12.2px;
+      color: #1e293b;
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 5px 14px;
+    }
+
+    .cert-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      padding: 4px 8px;
+      background: var(--soft);
+      border-left: 3px solid var(--accent);
+      font-size: 11.8px;
+    }
+
+    .cert-row.pro {
+      border-left-color: #b45309;
+      background: #fffbeb;
+    }
+
+    .cert-code {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .cert-id {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      color: var(--muted);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .award-box {
+      padding: 6px 10px;
+      background: #f0f9ff;
+      border-left: 3px solid var(--accent);
+      font-size: 12.2px;
+    }
+
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+
+    .skills-table th,
+    .skills-table td {
+      text-align: left;
+      vertical-align: top;
+      padding: 3px 0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .skills-table tr:last-child th,
+    .skills-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .skills-table th {
+      width: 195px;
+      font-weight: 700;
+      color: var(--ink);
+      padding-right: 12px;
+    }
+
+    .skills-table td {
+      color: #1e293b;
+    }
+
+    .privacy-foot {
+      margin-top: 12px;
+      padding-top: 8px;
+      border-top: 1px solid var(--line);
+      font-size: 10.5px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 720px) {
+      .sheet {
+        padding: 20px 18px;
+        margin: 12px auto 24px;
+      }
+      .cert-grid {
+        grid-template-columns: 1fr;
+      }
+      .skills-table th {
+        width: 135px;
+      }
+    }
+
+    @page {
+      size: A4;
+      margin: 10mm 11mm;
+    }
+
+    body.in-iframe {
+      padding: 12px 0;
+    }
+
+    body.in-iframe .toolbar {
+      display: none;
+    }
+
+    @media print {
+      html, body {
+        background: #ffffff;
+        font-size: 11.2px;
+        line-height: 1.38;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .sheet {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        border-top: 3px solid var(--accent);
+      }
+
+      h1 { font-size: 20px; }
+      h2 { font-size: 10px; margin-bottom: 5px; }
+      section { margin-bottom: 9px; }
+      .item { margin-bottom: 6px; }
+      .cert-row { padding: 2.5px 6px; font-size: 10.4px; }
+      .cert-id { font-size: 9.8px; }
+      ul.compact li { font-size: 10.6px; margin-bottom: 1.5px; }
+      .skills-table { font-size: 10.6px; }
+      .skills-table th { width: 165px; }
+      .contact-row a { border-bottom: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar no-print">
+    <div class="toolbar-title">ATS-Friendly Engineering Resume // A4 Print Layout</div>
+    <div class="toolbar-actions">
+      <a class="btn" href="./index.html">&larr; Back to Portfolio</a>
+      <button class="btn btn-primary" type="button" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <header class="resume-header">
+      <h1>Billy Christopher Zavellin</h1>
+      <p class="subtitle">D-IV Mechanical Design &amp; Construction Engineering (TPKM) · Politeknik Negeri Bandung (POLBAN)</p>
+      <div class="contact-row">
+        <span>Bandung, Indonesia</span>
+        <span class="sep">|</span>
+        <a href="mailto:billyzavellin6097@gmail.com">billyzavellin6097@gmail.com</a>
+        <span class="sep">|</span>
+        <span id="cv-linkedin-slot">LinkedIn: Available via Portfolio Config</span>
+        <span class="sep">|</span>
+        <span>Verify Certs: <a href="https://3dexperience.virtualtester.com/" target="_blank" rel="noopener">3dexperience.virtualtester.com</a></span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Undergraduate Mechanical Design &amp; Construction Engineering student at Politeknik Negeri Bandung (2024–2028) focused on parametric CAD, structural &amp; failure analysis, reverse engineering, additive manufacturing, and embedded mechatronics control. Holds 7 official Dassault Systèmes SOLIDWORKS certifications (including <strong>CSWP-MD</strong>), ranked <strong>Top 20 / Rank 14</strong> in ISC 2026 Tool Design, serves as <strong>2026 Chair of HMJTM POLBAN</strong>, and assists the 3D Printing &amp; SKPI CAD Laboratory.
+      </p>
+    </section>
+
+    <section>
+      <h2>Verified SOLIDWORKS Certifications (Dassault Systèmes)</h2>
+      <div class="cert-grid">
+        <div class="cert-row pro">
+          <span class="cert-code">CSWP-MD (Mechanical Design — Pro)</span>
+          <span class="cert-id">C-JSQYPFZ9VR</span>
+        </div>
+        <div class="cert-row">
+          <span class="cert-code">CSWA-MD (Mechanical Design)</span>
+          <span class="cert-id">C-MLP69H32NW</span>
+        </div>
+        <div class="cert-row">
+          <span class="cert-code">CSWA-S (Simulation / FEA)</span>
+          <span class="cert-id">C-E296DVH5NF</span>
+        </div>
+        <div class="cert-row">
+          <span class="cert-code">CSWA-AM (Additive Manufacturing)</span>
+          <span class="cert-id">C-J3VCLDX4Z6</span>
+        </div>
+        <div class="cert-row">
+          <span class="cert-code">CSWA-E (Electrical)</span>
+          <span class="cert-id">C-YZTXBJ93G2</span>
+        </div>
+        <div class="cert-row">
+          <span class="cert-code">CSWA-Sustainability</span>
+          <span class="cert-id">C-6BV548YTPZ</span>
+        </div>
+        <div class="cert-row">
+          <span class="cert-code">CSWA-xMold</span>
+          <span class="cert-id">C-62Q53W8UVD</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Awards &amp; Recognition</h2>
+      <div class="award-box">
+        <strong>Top 20 Finalist (Rank 14) — International Student Competition (ISC) 2026, Tool Design Category</strong><br />
+        Universitas Bangka Belitung · Recognized for <em>Eco-Crush</em> manual waste crusher tool design · Certificate No.: <code>9101/UN50/A.A1/E/KM/2026</code>
+      </div>
+    </section>
+
+    <section class="allow-break">
+      <h2>Featured Engineering Projects</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Eco-Crush — Multi-Container Manual Lever-Press Crusher</span>
+          <span class="item-meta">2026 · Top 20 ISC 2026</span>
+        </div>
+        <ul class="compact">
+          <li>Designed and prototyped a manual lever-press tool accommodating 240 ml–1.5 L plastic bottles and metal cans, targeting ~80% volume reduction (down to ~20% initial volume).</li>
+          <li>Applied ASTM D638-referenced empirical yield calculation, complete BOM/BOQ costing, and S-Curve planning vs. realization tracking.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Ring-5 Go-Kart Wheel Rim Failure Analysis</span>
+          <span class="item-meta">2026 · ISO 5807 Workflow</span>
+        </div>
+        <ul class="compact">
+          <li>Investigated in-service rim failure using macro-fractography, OES spectrometry chemical composition testing, Micro-Vickers hardness (<strong>57.8 HV</strong>), and annotated optical metallography.</li>
+          <li>Structured investigation via ISO 5807 flowchart and delivered redesigned SOLIDWORKS CAD model (<code>Velg_Gokart_Ring5.SLDPRT</code>).</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Reverse Engineering: Torsion Testing Rig &amp; 7-Part Tape Mechanism</span>
+          <span class="item-meta">2026 · 3D Scan → CAD → Print</span>
+        </div>
+        <ul class="compact">
+          <li><em>Kasus Besar:</em> Architected PLA/ABS 3D-printed specimen torsion testing machine with Tree Diagram, Indented BOM, and FFMP Matrix covering Drive and Reaction/Torque-Sensing sub-assemblies.</li>
+          <li><em>Kasus Kecil:</em> Reconstructed 7-component Joyko CT-588 mechanism via Revopoint 3D Scanner &rarr; Geomagic/MeshLab &rarr; SOLIDWORKS &rarr; FDM 3D printing validation (<code>take-up-gear.stl</code>).</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">PID Egg Incubator Controller &amp; Custom FDM Enclosures</span>
+          <span class="item-meta">2026 · Arduino Timer2 PID</span>
+        </div>
+        <ul class="compact">
+          <li>Engineered Arduino UNO R3 + SHT31-D (I2C <code>0x44</code>) + Chiyoda 60 W AC lamp + RobotDyn TRIAC dimmer targeting 37.5 &deg;C using Hardware Timer2 non-blocking phase-angle control (8,000 &mu;s blanking, 50% floor) to eliminate Timer1 conflict with Pin D9 IRF520 MOSFET PWM fan.</li>
+          <li>Diagnosed heater overpower via open-loop test (44.29 &deg;C &rarr; 48.00 &deg;C), defined closed-loop starting gains (Kp 35–55, Ki 0.5–1.5, Kd 15–35), and designed 3D-printable enclosures (<code>arduino-case.stl</code>, <code>console-panel.stl</code>).</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">CFRP Prosthetic Running Blade (Class T61) <span class="status-tag">In Progress</span></span>
+          <span class="item-meta">2026 · Composite CAE</span>
+        </div>
+        <ul class="compact">
+          <li>Evaluating orthotropic CFRP J-shaped vs. C-shaped cantilever blade biomechanics under ISO 10328 load angles (&minus;15&deg; heel-strike, +20&deg; toe-off) and IPC World Para Athletics Rule 6.13 MASH constraint.</li>
+          <li>Applying Classical Lamination Theory (CLT) with Tsai-Hill and Tsai-Wu failure criteria; full FEA stress contour and ply-sequence optimization pending completion.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="allow-break">
+      <h2>Leadership &amp; Laboratory Experience</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Chair (Ketua) — HMJTM POLBAN</span>
+          <span class="item-meta">2026 – Present</span>
+        </div>
+        <div class="item-sub">Mechanical Engineering Student Association, Politeknik Negeri Bandung</div>
+        <ul class="compact">
+          <li>Leading departments, strategic association programs, delegate representation, and coordination of Mecha Expo 2026.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Laboratory Assistant (ASLAB) — 3D Printing &amp; SKPI CAD</span>
+          <span class="item-meta">2025 – Present</span>
+        </div>
+        <div class="item-sub">Politeknik Negeri Bandung</div>
+        <ul class="compact">
+          <li>Overseeing FDM mass-production filament planning, engineering Revopoint POP3 turntable rings (<code>scanner-turntable.stl</code>), and supporting SKPI CSWA-MD &amp; CSWPA-Sheet Metal programs.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Oversight &amp; BUU Commission Staff — MPMM / MPM POLBAN</span>
+          <span class="item-meta">2025 – 2026</span>
+        </div>
+        <ul class="compact">
+          <li>Evaluated executive student organization activities and assisted cross-UKM coordination and governance review.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Beasiswa BENSIN Batch 5 Awardee — Ikatan Alumni Mesin (IAM POLBAN)</span>
+          <span class="item-meta">2025 – 2026</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Speaker (LKMM-TM) &amp; National Event Committee (Jingle Wave &amp; Tenacity)</span>
+          <span class="item-meta">2023 – 2025</span>
+        </div>
+        <ul class="compact">
+          <li>Delivered leadership sessions and contributed to planning &amp; execution of national youth programs reaching 3,000–3,500+ attendees.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <table class="skills-table">
+        <tr>
+          <th>CAD &amp; Mechanical Design</th>
+          <td>SOLIDWORKS (CSWP-MD), GD&amp;T &amp; 2D Drafting, DFM / Assembly Architecture, Surface &amp; Sheet Metal</td>
+        </tr>
+        <tr>
+          <th>Analysis &amp; Materials</th>
+          <td>SOLIDWORKS Simulation / FEA (CSWA-S), Failure Analysis (ISO 5807), Optical Metallography, OES Spectrometry, Micro-Vickers, Analytical Sizing &amp; Yield Calculations</td>
+        </tr>
+        <tr>
+          <th>Reverse Eng. &amp; Additive</th>
+          <td>Revopoint POP3 3D Scanning, Geomagic / MeshLab Mesh Repair, FDM 3D Printing &amp; DfAM (CSWA-AM), FFMP Matrix &amp; Indented BOM</td>
+        </tr>
+        <tr>
+          <th>Mechatronics &amp; Control</th>
+          <td>Arduino UNO R3, Hardware Timer2 Non-Blocking PID, SHT31-D I2C Sensors, TRIAC Dimming, MOSFET PWM, PLC &amp; Electro-Pneumatics (Coursework)</td>
+        </tr>
+        <tr>
+          <th>Manufacturing &amp; Delivery</th>
+          <td>CNC Turning/Milling &amp; G-Code (Coursework), CAM Cimatron (Coursework), BOM / BOQ Costing, S-Curve Scheduling</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Politeknik Negeri Bandung (POLBAN) — D-IV Mechanical Design &amp; Construction Engineering (TPKM)</span>
+          <span class="item-meta">2024 – 2028</span>
+        </div>
+        <div class="item-sub">Core Coursework: CAD, CAE/FEA, Failure Analysis, Reverse Engineering, CNC/CAM, Heat Transfer, Mechatronics, Design Projects 1–2</div>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">SMAN 25 Bandung</span>
+          <span class="item-meta">Graduated 2024</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="privacy-foot">
+      <span>Supporting Works: Crimping Pliers Assembly (2025) · SOAPBOX 24 Ackermann Steering (2024) · PKM Fish Feed Pellet Machine (2025)</span>
+      <span>REV 1.0 // 2026</span>
+    </footer>
+  </main>
+
+  <script type="module">
+    if (window.self !== window.top) {
+      document.body.classList.add('in-iframe');
+    }
+    // Optional: read LinkedIn URL from SITE_CONFIG when served over HTTP, fail silently if opened via file://
+    import('./js/data/config.js').then(({ SITE_CONFIG }) => {
+      const slot = document.getElementById('cv-linkedin-slot');
+      if (slot && SITE_CONFIG && SITE_CONFIG.linkedinUrl) {
+        slot.innerHTML = '';
+        const link = document.createElement('a');
+        link.href = SITE_CONFIG.linkedinUrl;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = SITE_CONFIG.linkedinUrl.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+        slot.appendChild(document.createTextNode('LinkedIn: '));
+        slot.appendChild(link);
+      } else if (slot) {
+        const params = new URLSearchParams(window.location.search);
+        const li = params.get('linkedin');
+        if (li && /^https?:\/\//i.test(li)) {
+          slot.innerHTML = '';
+          const link = document.createElement('a');
+          link.href = li;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.textContent = li.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+          slot.appendChild(document.createTextNode('LinkedIn: '));
+          slot.appendChild(link);
+        }
+      }
+    }).catch(() => {});
+  </script>
+</body>
+</html>

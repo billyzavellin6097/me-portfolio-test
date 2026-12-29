@@ -1,0 +1,205 @@
+/* ============================================================================
+ *  BILLY CHRISTOPHER ZAVELLIN — DESIGN TOKENS (PRECISION CAD STUDIO)
+ *  ----------------------------------------------------------------------------
+ *  [ID] Panduan Kustomisasi Cepat (Ubah tampilan dalam hitungan detik):
+ *       1. Warna Aksen Utama  : ubah --accent-amber & --accent-cyan di bawah.
+ *       2. Palet Background   : ubah --bg-canvas, --bg-surface, --bg-elevated.
+ *       3. Tema Default       : atribut data-theme="dark" | "light" di <html>.
+ *       4. Tipografi / Font   : ubah --font-display, --font-sans, --font-mono
+ *                               (default: Space Grotesk, IBM Plex Sans,
+ *                               JetBrains Mono; sesuaikan di index.html).
+ *       5. Grid Millimeter    : ubah --grid-minor-size, --grid-major-size,
+ *                               dan opacity pada --grid-line-*.
+ *
+ *  [EN] Quick Customization Guide (Swap look & feel in seconds):
+ *       1. Primary Accents    : edit --accent-amber & --accent-cyan below.
+ *       2. Surface Palette    : edit --bg-canvas, --bg-surface, --bg-elevated.
+ *       3. Default Theme      : toggle data-theme="dark" | "light" on <html>.
+ *       4. Typography / Fonts : edit --font-display, --font-sans, --font-mono
+ *                               (defaults: Space Grotesk, IBM Plex Sans,
+ *                               JetBrains Mono; match link in index.html).
+ *       5. Millimeter Grid    : edit --grid-minor-size, --grid-major-size,
+ *                               and opacity values on --grid-line-*.
+ * ============================================================================ */
+
+:root {
+  /* --- Typography / Tipografi --- */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* --- Font Scale --- */
+  --text-xs: 0.72rem;      /* 11.5px */
+  --text-sm: 0.84rem;      /* 13.4px */
+  --text-base: 0.96rem;    /* 15.4px */
+  --text-md: 1.08rem;      /* 17.3px */
+  --text-lg: 1.25rem;      /* 20px */
+  --text-xl: 1.62rem;      /* 26px */
+  --text-2xl: clamp(1.75rem, 2.5vw, 2.25rem);
+  --text-hero: clamp(2.15rem, 4.1vw, 3.55rem);
+
+  /* --- Layout Dimensions / Dimensi Tata Letak --- */
+  --hud-height: 60px;
+  --tree-width: 268px;
+  --status-height: 30px;
+  --content-max: 1180px;
+
+  /* --- Spacing Scale --- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* --- Radii (Sharp Architectural CAD Geometry) --- */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+
+  /* --- Grid Millimeter CAD --- */
+  --grid-minor-size: 16px;
+  --grid-major-size: 80px;
+
+  /* --- Transitions --- */
+  --ease-cad: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-base: 190ms;
+  --dur-slow: 280ms;
+
+  /* --- Z-Index Layers --- */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-status: 40;
+  --z-tree: 50;
+  --z-hud: 60;
+  --z-tree-backdrop: 65;
+  --z-drawer: 80;
+  --z-modal: 90;
+  --z-palette: 100;
+  --z-lightbox: 110;
+  --z-toast: 120;
+
+  color-scheme: dark;
+}
+
+/* ============================================================================
+ *  DARK THEME (DEFAULT) — PRECISION CAD STUDIO
+ * ============================================================================ */
+:root,
+[data-theme="dark"] {
+  --bg-canvas: #0d1015;
+  --bg-surface: #141922;
+  --bg-elevated: #1b222e;
+  --bg-glass: rgba(13, 16, 21, 0.86);
+  --bg-viewport: #0b0f16;
+  --bg-backdrop: rgba(6, 9, 14, 0.72);
+
+  --border-hairline: #273142;
+  --border-strong: #37455c;
+  --border-subtle: rgba(255, 255, 255, 0.06);
+
+  --text-primary: #edf2f7;
+  --text-secondary: #9aa7b8;
+  --text-muted: #8494aa;
+  --text-inverse: #0d1015;
+
+  /* Primary Engineering Accents (Ubah di sini untuk ganti tema aksen) */
+  --accent-amber: #f59e0b;
+  --accent-amber-hover: #fbbf24;
+  --accent-amber-soft: rgba(245, 158, 11, 0.14);
+  --accent-amber-glow: rgba(245, 158, 11, 0.32);
+  --accent-primary: var(--accent-amber);
+
+  --accent-cyan: #38bdf8;
+  --accent-cyan-hover: #7dd3fc;
+  --accent-cyan-soft: rgba(56, 189, 248, 0.12);
+  --accent-cyan-glow: rgba(56, 189, 248, 0.28);
+
+  --status-completed: #22c55e;
+  --status-completed-soft: rgba(34, 197, 94, 0.14);
+  --status-progress: #f59e0b;
+  --status-progress-soft: rgba(245, 158, 11, 0.15);
+
+  /* CAD Millimeter Drafting Grid */
+  --grid-line-minor: rgba(56, 189, 248, 0.055);
+  --grid-line-major: rgba(56, 189, 248, 0.105);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.65);
+
+  --scrollbar-thumb: #2d394d;
+  --scrollbar-thumb-hover: #41516c;
+}
+
+/* ============================================================================
+ *  LIGHT THEME — BLUEPRINT PAPER
+ * ============================================================================ */
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-canvas: #f5f7fa;
+  --bg-surface: #ffffff;
+  --bg-elevated: #eef2f6;
+  --bg-glass: rgba(245, 247, 250, 0.9);
+  --bg-viewport: #e8edf4;
+  --bg-backdrop: rgba(15, 23, 42, 0.48);
+
+  --border-hairline: #d2dbe6;
+  --border-strong: #9fb0c5;
+  --border-subtle: rgba(15, 23, 42, 0.06);
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #59697e;
+  --text-inverse: #ffffff;
+
+  --accent-amber: #a84e08;
+  --accent-amber-hover: #8a3f06;
+  --accent-amber-soft: rgba(168, 78, 8, 0.11);
+  --accent-amber-glow: rgba(168, 78, 8, 0.22);
+  --accent-primary: var(--accent-amber);
+
+  --accent-cyan: #0369a1;
+  --accent-cyan-hover: #075985;
+  --accent-cyan-soft: rgba(3, 105, 161, 0.1);
+  --accent-cyan-glow: rgba(3, 105, 161, 0.2);
+
+  --status-completed: #166534;
+  --status-completed-soft: rgba(22, 101, 52, 0.11);
+  --status-progress: #9a4706;
+  --status-progress-soft: rgba(168, 78, 8, 0.12);
+
+  /* Blueprint Drafting Grid */
+  --grid-line-minor: rgba(2, 132, 199, 0.07);
+  --grid-line-major: rgba(2, 132, 199, 0.13);
+
+  --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 12px 28px rgba(15, 23, 42, 0.1);
+  --shadow-lg: 0 24px 56px rgba(15, 23, 42, 0.18);
+
+  --scrollbar-thumb: #bcc8d6;
+  --scrollbar-thumb-hover: #94a6bc;
+}
+
+/* ============================================================================
+ *  BLUEPRINT INSPECTION MODE OVERRIDES
+ * ============================================================================ */
+[data-theme="dark"][data-blueprint="on"] {
+  --grid-line-minor: rgba(56, 189, 248, 0.105);
+  --grid-line-major: rgba(56, 189, 248, 0.21);
+}
+
+[data-theme="light"][data-blueprint="on"] {
+  --grid-line-minor: rgba(2, 132, 199, 0.135);
+  --grid-line-major: rgba(2, 132, 199, 0.24);
+}

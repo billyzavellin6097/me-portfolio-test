@@ -1,0 +1,320 @@
+/**
+ * Bilingual UI string dictionary (English / Bahasa Indonesia).
+ * Every key in `en` has a matching key in `id`.
+ */
+
+export const I18N = {
+  en: {
+    // Nav / HUD
+    'hud.search': 'Search...',
+    'hud.blueprint': 'Blueprint',
+    'hud.cv': 'CV / Resume',
+    'hud.treeTitle': 'Feature Tree',
+    'hud.treeSubtitle': 'Assembly Navigator',
+    'hud.closeTree': 'Close navigation tree',
+
+    // Hero
+    'hero.badge': 'PORTFOLIO // D-IV TPKM POLBAN',
+    'hero.greeting': 'Billy Christopher Zavellin',
+    'hero.role': 'Mechanical Design & Engineering Student — CAD, Failure Analysis, Reverse Engineering & Mechatronics',
+    'hero.summary': 'Undergraduate at Politeknik Negeri Bandung (2024–2028) building verifiable mechanical hardware, simulation-backed designs, and 3D-printed prototypes. CSWP-MD certified, ISC 2026 Top 20 Tool Design finalist, and 2026 HMJTM POLBAN Chair.',
+    'hero.ctaLinkedin': 'LinkedIn Profile',
+    'hero.ctaCv': 'View CV',
+    'hero.ctaEmail': 'Email Me',
+    'hero.ctaProjects': 'Explore Projects',
+    'hero.scrollHint': 'Scroll to inspect assembly',
+    'hero.portraitTag': 'POLBAN // TPKM-24',
+
+    // Credentials
+    'credentials.eyebrow': '01 // VERIFICATION',
+    'credentials.title': 'Certifications & Awards',
+    'credentials.subtitle': 'Seven official Dassault Systèmes SOLIDWORKS credentials alongside international tool design recognition. Click any ID to copy for portal verification.',
+    'credentials.verifyPortal': 'Verify on 3DEXPERIENCE Portal',
+    'credentials.copyId': 'Copy ID',
+    'credentials.copiedId': 'Copied',
+    'credentials.tierPro': 'Professional',
+    'credentials.tierAssoc': 'Associate',
+    'credentials.tierAward': 'Award',
+
+    // Projects
+    'projects.eyebrow': '02 // CASE STUDIES',
+    'projects.title': 'Engineering Projects',
+    'projects.subtitle': 'Selected hardware, failure-investigation, reverse-engineering, control, and composite-analysis projects documented from concept through validation.',
+    'projects.supportingTitle': 'Supporting Works & Lab Initiatives',
+    'projects.supportingSubtitle': 'Compact records of foundational assemblies, competition proposals, and laboratory engineering support.',
+    'projects.filterAll': 'All',
+    'projects.filterCompleted': 'Completed',
+    'projects.filterInProgress': 'In Progress',
+    'projects.statusCompleted': 'Completed',
+    'projects.statusInProgress': 'In Progress',
+    'projects.openCaseStudy': 'Open Case Study',
+    'projects.inspect3d': 'Inspect 3D STL',
+    'projects.clearFilter': 'Clear filter',
+    'projects.filterBannerPrefix': 'Filtered by skill:',
+    'projects.filterBannerSuffix': 'matching project(s)',
+    'projects.noMatches': 'No projects match the current filter.',
+
+    // Case-Study Drawer
+    'drawer.close': 'Close drawer',
+    'drawer.copyLink': 'Copy Project Link',
+    'drawer.linkCopied': 'Link Copied',
+    'drawer.inspect3d': 'Load in 3D CAD Studio',
+    'drawer.problem': 'Problem Statement',
+    'drawer.constraints': 'Constraints & Targets',
+    'drawer.design': 'Design & Architecture',
+    'drawer.analysis': 'Engineering Analysis',
+    'drawer.results': 'Results & Validation',
+    'drawer.gallery': 'Documentation Gallery',
+    'drawer.tools': 'Tools & Standards',
+    'drawer.metrics': 'Key Specifications',
+    'drawer.ongoingNotice': 'Active Research — Preliminary Scope Only',
+    'drawer.relatedSkills': 'Linked Skills',
+
+    // 3D CAD Studio
+    'cad.eyebrow': '03 // INTERACTIVE VIEWPORT',
+    'cad.title': 'Live 3D CAD Studio',
+    'cad.subtitle': 'Inspect genuine .STL geometry exported from coursework, reverse-engineering scans, PID incubator housings, and lab turntable tooling.',
+    'cad.modeShaded': 'Shaded',
+    'cad.modeWireframe': 'Wireframe',
+    'cad.modeXray': 'X-Ray',
+    'cad.btnReset': 'Reset View',
+    'cad.btnRotate': 'Auto-Rotate',
+    'cad.btnGrid': 'Grid',
+    'cad.labelTriangles': 'Triangles',
+    'cad.labelBbox': 'Bounding Box (units)',
+    'cad.labelSource': 'Pipeline',
+    'cad.btnRelated': 'Open Related Case Study',
+    'cad.hint': 'Drag to orbit · Scroll to zoom · Right-drag to pan',
+    'cad.loading': 'Loading STL mesh…',
+    'cad.error': 'Unable to load this STL model.',
+    'cad.fallbackNotice': 'Interactive 3D rendering requires WebGL and a local HTTP server.',
+
+    // Skills
+    'skills.eyebrow': '04 // COMPETENCY MATRIX',
+    'skills.title': 'Technical Skills',
+    'skills.subtitle': 'Structured engineering capabilities linked directly to documented projects. Click a skill with linked projects to filter the case-study grid.',
+    'skills.hint': 'Click any linked skill to cross-filter matching projects.',
+    'skills.projectsCount': 'projects',
+
+    // Timeline
+    'timeline.eyebrow': '05 // EXPERIENCE & EDUCATION',
+    'timeline.title': 'Leadership, Lab & Academic Timeline',
+    'timeline.subtitle': 'Student leadership, 3D printing laboratory assistantship, oversight duties, scholarships, and national event roles at POLBAN.',
+
+    // Contact
+    'contact.eyebrow': '06 // CONTACT',
+    'contact.title': 'Get in Touch',
+    'contact.subtitle': 'Open to mechanical design internships, CAD/CAE collaborations, research discussions, and engineering competitions.',
+    'contact.labelEmail': 'Direct Email',
+    'contact.btnCopy': 'Copy Email',
+    'contact.btnMail': 'Send Email',
+    'contact.btnLinkedin': 'LinkedIn',
+    'contact.btnCv': 'Open Printable CV',
+    'contact.privacyNote': 'Phone number intentionally omitted from this public web portfolio for privacy. Please reach out via email or LinkedIn.',
+    'contact.footerMeta': 'Billy Christopher Zavellin · Mechanical Design Portfolio · REV 1.0 // 2026',
+    'contact.linkedinNotSet': 'LinkedIn URL not configured yet — add it in js/data/config.js.',
+
+    // Modals / Command Palette / CV
+    'cv.title': 'Engineering Resume — Billy Christopher Zavellin',
+    'cv.print': 'Print / Save PDF',
+    'cv.newTab': 'Open Full Page',
+    'cmd.placeholder': 'Search projects, certs, 3D models, skills, or actions…',
+    'cmd.hint': 'Use ↑ ↓ to navigate · Enter to open · Esc to close',
+    'cmd.empty': 'No matching items found.',
+    'cmd.groupProjects': 'Projects',
+    'cmd.groupCerts': 'Certifications & Awards',
+    'cmd.groupModels': '3D STL Models',
+    'cmd.groupSkills': 'Skills',
+    'cmd.groupActions': 'Quick Actions',
+    'cmd.actionCv': 'Open Printable CV / Resume',
+    'cmd.actionEmail': 'Copy Public Email Address',
+    'cmd.actionBlueprint': 'Toggle Blueprint Grid Overlay',
+    'cmd.actionLang': 'Switch Language (EN / ID)',
+    'cmd.actionTheme': 'Toggle Light / Dark Theme',
+
+    // Feature Tree labels
+    'tree.root': 'BCZ_Portfolio_2026.SLDASM',
+    'tree.hero': 'Overview / Hero',
+    'tree.credentials': 'Certifications (8)',
+    'tree.projects': 'Projects & Studies',
+    'tree.cadStudio': '3D CAD Studio (4)',
+    'tree.skills': 'Skill Matrix',
+    'tree.timeline': 'Timeline & Lab',
+    'tree.contact': 'Contact & Export',
+
+    // Status bar
+    'status.blueprintOff': 'GRID: OFF',
+    'status.blueprintOn': 'GRID: ON',
+    'status.filterNone': 'FILTER: ALL',
+    'status.activeNodeLabel': 'SECTION',
+    'status.emailCopied': 'Email copied',
+
+    // Toasts
+    'toast.emailCopied': 'Email copied: billyzavellin6097@gmail.com',
+    'toast.certCopied': 'Certificate ID copied to clipboard',
+    'toast.projectLinkCopied': 'Project deep link copied to clipboard',
+    'toast.linkedinMissing': 'LinkedIn link is not set yet. Paste your URL in js/data/config.js.',
+    'toast.blueprintOn': 'Blueprint grid overlay enabled',
+    'toast.blueprintOff': 'Blueprint grid overlay disabled',
+    'toast.langSwitched': 'Language switched to English',
+    'toast.themeSwitched': 'Theme updated',
+    'toast.filterCleared': 'Skill filter cleared'
+  },
+
+  id: {
+    // Nav / HUD
+    'hud.search': 'Cari...',
+    'hud.blueprint': 'Blueprint',
+    'hud.cv': 'CV / Resume',
+    'hud.treeTitle': 'Feature Tree',
+    'hud.treeSubtitle': 'Navigator Assembly',
+    'hud.closeTree': 'Tutup pohon navigasi',
+
+    // Hero
+    'hero.badge': 'PORTOFOLIO // D-IV TPKM POLBAN',
+    'hero.greeting': 'Billy Christopher Zavellin',
+    'hero.role': 'Mahasiswa Desain & Rekayasa Mekanik — CAD, Analisis Kegagalan, Reverse Engineering & Mekatronika',
+    'hero.summary': 'Mahasiswa Politeknik Negeri Bandung (2024–2028) yang merancang perangkat mekanik terukur, desain berbasis simulasi, dan prototipe cetak 3D. Tersertifikasi CSWP-MD, Finalis Top 20 Tool Design ISC 2026, serta Ketua HMJTM POLBAN 2026.',
+    'hero.ctaLinkedin': 'Profil LinkedIn',
+    'hero.ctaCv': 'Lihat CV',
+    'hero.ctaEmail': 'Kirim Email',
+    'hero.ctaProjects': 'Lihat Proyek',
+    'hero.scrollHint': 'Gulir untuk memeriksa assembly',
+    'hero.portraitTag': 'POLBAN // TPKM-24',
+
+    // Credentials
+    'credentials.eyebrow': '01 // VERIFIKASI',
+    'credentials.title': 'Sertifikasi & Penghargaan',
+    'credentials.subtitle': 'Tujuh sertifikasi resmi Dassault Systèmes SOLIDWORKS beserta penghargaan desain perkakas tingkat internasional. Klik ID mana pun untuk menyalin dan memverifikasi.',
+    'credentials.verifyPortal': 'Verifikasi di Portal 3DEXPERIENCE',
+    'credentials.copyId': 'Salin ID',
+    'credentials.copiedId': 'Tersalin',
+    'credentials.tierPro': 'Profesional',
+    'credentials.tierAssoc': 'Associate',
+    'credentials.tierAward': 'Penghargaan',
+
+    // Projects
+    'projects.eyebrow': '02 // STUDI KASUS',
+    'projects.title': 'Proyek Rekayasa',
+    'projects.subtitle': 'Kumpulan proyek perancangan mekanik, analisis kegagalan, rekayasa ulang, sistem kontrol, dan analisis komposit dari tahap konsep hingga validasi.',
+    'projects.supportingTitle': 'Karya Pendukung & Inisiatif Lab',
+    'projects.supportingSubtitle': 'Dokumentasi ringkas assembly dasar, proposal kompetisi, dan dukungan teknis laboratorium.',
+    'projects.filterAll': 'Semua',
+    'projects.filterCompleted': 'Selesai',
+    'projects.filterInProgress': 'Berjalan',
+    'projects.statusCompleted': 'Selesai',
+    'projects.statusInProgress': 'Berjalan',
+    'projects.openCaseStudy': 'Buka Studi Kasus',
+    'projects.inspect3d': 'Lihat 3D STL',
+    'projects.clearFilter': 'Hapus filter',
+    'projects.filterBannerPrefix': 'Filter keahlian:',
+    'projects.filterBannerSuffix': 'proyek terkait',
+    'projects.noMatches': 'Tidak ada proyek yang cocok dengan filter saat ini.',
+
+    // Case-Study Drawer
+    'drawer.close': 'Tutup panel',
+    'drawer.copyLink': 'Salin Tautan Proyek',
+    'drawer.linkCopied': 'Tautan Tersalin',
+    'drawer.inspect3d': 'Muat di Studio CAD 3D',
+    'drawer.problem': 'Rumusan Masalah',
+    'drawer.constraints': 'Batasan & Target Desain',
+    'drawer.design': 'Desain & Arsitektur',
+    'drawer.analysis': 'Analisis Rekayasa',
+    'drawer.results': 'Hasil & Validasi',
+    'drawer.gallery': 'Galeri Dokumentasi',
+    'drawer.tools': 'Perangkat & Standar',
+    'drawer.metrics': 'Spesifikasi Utama',
+    'drawer.ongoingNotice': 'Riset Aktif — Ruang Lingkup Awal',
+    'drawer.relatedSkills': 'Keahlian Terkait',
+
+    // 3D CAD Studio
+    'cad.eyebrow': '03 // VIEWPORT INTERAKTIF',
+    'cad.title': 'Studio CAD 3D Langsung',
+    'cad.subtitle': 'Periksa geometri .STL asli dari hasil pemindaian reverse engineering, casing inkubator PID, dan komponen turntable laboratorium.',
+    'cad.modeShaded': 'Shaded',
+    'cad.modeWireframe': 'Wireframe',
+    'cad.modeXray': 'X-Ray',
+    'cad.btnReset': 'Reset Kamera',
+    'cad.btnRotate': 'Putar Otomatis',
+    'cad.btnGrid': 'Grid',
+    'cad.labelTriangles': 'Segitiga (Tris)',
+    'cad.labelBbox': 'Dimensi Bounding Box',
+    'cad.labelSource': 'Alur Kerja',
+    'cad.btnRelated': 'Buka Studi Kasus Terkait',
+    'cad.hint': 'Seret untuk putar · Gulir untuk zoom · Klik kanan untuk geser',
+    'cad.loading': 'Memuat mesh STL…',
+    'cad.error': 'Gagal memuat model STL ini.',
+    'cad.fallbackNotice': 'Pratinjau 3D interaktif memerlukan WebGL dan server HTTP lokal.',
+
+    // Skills
+    'skills.eyebrow': '04 // MATRIKS KOMPETENSI',
+    'skills.title': 'Keahlian Teknis',
+    'skills.subtitle': 'Kapabilitas rekayasa terstruktur yang terhubung langsung ke dokumentasi proyek. Klik keahlian berlabel proyek untuk memfilter daftar studi kasus.',
+    'skills.hint': 'Klik keahlian terhubung untuk menyaring proyek terkait.',
+    'skills.projectsCount': 'proyek',
+
+    // Timeline
+    'timeline.eyebrow': '05 // PENGALAMAN & PENDIDIKAN',
+    'timeline.title': 'Kepemimpinan, Lab & Riwayat Akademik',
+    'timeline.subtitle': 'Peran kepemimpinan mahasiswa, asisten laboratorium 3D printing, pengawasan organisasi, beasiswa, dan kepanitiaan nasional di POLBAN.',
+
+    // Contact
+    'contact.eyebrow': '06 // KONTAK',
+    'contact.title': 'Hubungi Saya',
+    'contact.subtitle': 'Terbuka untuk kesempatan magang desain mekanik, kolaborasi CAD/CAE, diskusi riset, dan kompetisi rekayasa.',
+    'contact.labelEmail': 'Email Langsung',
+    'contact.btnCopy': 'Salin Email',
+    'contact.btnMail': 'Kirim Email',
+    'contact.btnLinkedin': 'LinkedIn',
+    'contact.btnCv': 'Buka CV Siap Cetak',
+    'contact.privacyNote': 'Nomor telepon sengaja tidak ditampilkan pada portofolio publik demi privasi. Silakan hubungi melalui email atau LinkedIn.',
+    'contact.footerMeta': 'Billy Christopher Zavellin · Portofolio Desain Mekanik · REV 1.0 // 2026',
+    'contact.linkedinNotSet': 'URL LinkedIn belum diisi — tambahkan di js/data/config.js.',
+
+    // Modals / Command Palette / CV
+    'cv.title': 'Resume Rekayasa — Billy Christopher Zavellin',
+    'cv.print': 'Cetak / Simpan PDF',
+    'cv.newTab': 'Buka Halaman Penuh',
+    'cmd.placeholder': 'Cari proyek, sertifikasi, model 3D, keahlian, atau aksi…',
+    'cmd.hint': 'Gunakan ↑ ↓ untuk navigasi · Enter untuk buka · Esc untuk tutup',
+    'cmd.empty': 'Tidak ada hasil yang cocok.',
+    'cmd.groupProjects': 'Proyek',
+    'cmd.groupCerts': 'Sertifikasi & Penghargaan',
+    'cmd.groupModels': 'Model STL 3D',
+    'cmd.groupSkills': 'Keahlian',
+    'cmd.groupActions': 'Aksi Cepat',
+    'cmd.actionCv': 'Buka CV / Resume Siap Cetak',
+    'cmd.actionEmail': 'Salin Alamat Email Publik',
+    'cmd.actionBlueprint': 'Aktif/Nonaktifkan Overlay Blueprint',
+    'cmd.actionLang': 'Ganti Bahasa (EN / ID)',
+    'cmd.actionTheme': 'Ganti Tema Gelap / Terang',
+
+    // Feature Tree labels
+    'tree.root': 'BCZ_Portfolio_2026.SLDASM',
+    'tree.hero': 'Ringkasan / Hero',
+    'tree.credentials': 'Sertifikasi (8)',
+    'tree.projects': 'Proyek & Studi',
+    'tree.cadStudio': 'Studio CAD 3D (4)',
+    'tree.skills': 'Matriks Keahlian',
+    'tree.timeline': 'Linimasa & Lab',
+    'tree.contact': 'Kontak & Ekspor',
+
+    // Status bar
+    'status.blueprintOff': 'GRID: MATI',
+    'status.blueprintOn': 'GRID: AKTIF',
+    'status.filterNone': 'FILTER: SEMUA',
+    'status.activeNodeLabel': 'BAGIAN',
+    'status.emailCopied': 'Email tersalin',
+
+    // Toasts
+    'toast.emailCopied': 'Email tersalin: billyzavellin6097@gmail.com',
+    'toast.certCopied': 'ID sertifikasi berhasil disalin',
+    'toast.projectLinkCopied': 'Tautan proyek berhasil disalin',
+    'toast.linkedinMissing': 'Link LinkedIn belum diatur. Tempel URL Anda di js/data/config.js.',
+    'toast.blueprintOn': 'Overlay grid blueprint diaktifkan',
+    'toast.blueprintOff': 'Overlay grid blueprint dinonaktifkan',
+    'toast.langSwitched': 'Bahasa diubah ke Bahasa Indonesia',
+    'toast.themeSwitched': 'Tema diperbarui',
+    'toast.filterCleared': 'Filter keahlian dihapus'
+  }
+};

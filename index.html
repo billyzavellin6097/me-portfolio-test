@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-blueprint="off">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Billy Christopher Zavellin — Mechanical Design &amp; Engineering Portfolio</title>
+  <meta name="description" content="Interactive CAD portfolio featuring CSWP-MD credentials, Top 20 ISC 2026 Tool Design, Failure Analysis, Reverse Engineering, PID Mechatronics &amp; live 3D .STL models.">
+  <meta name="author" content="Billy Christopher Zavellin">
+
+  <!-- OpenGraph / LinkedIn Preview -->
+  <meta property="og:url" content="https://billyzavellin6097.github.io/me-portfolio-test/">
+  <meta property="og:title" content="Billy Christopher Zavellin — Mechanical Design &amp; Engineering Portfolio">
+  <meta property="og:description" content="Interactive CAD portfolio featuring CSWP-MD credentials, Top 20 ISC 2026 Tool Design, Failure Analysis, Reverse Engineering, PID Mechatronics &amp; live 3D .STL models.">
+  <meta property="og:image" content="https://billyzavellin6097.github.io/me-portfolio-test/assets/img/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Billy Christopher Zavellin — Mechanical Design &amp; Engineering Portfolio">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Billy Christopher Zavellin — Mechanical Design &amp; Engineering Portfolio">
+  <meta name="twitter:description" content="Interactive CAD portfolio featuring CSWP-MD credentials, Top 20 ISC 2026 Tool Design, Failure Analysis, Reverse Engineering, PID Mechatronics &amp; live 3D .STL models.">
+  <meta name="twitter:image" content="https://billyzavellin6097.github.io/me-portfolio-test/assets/img/og-preview.png">
+
+  <!-- Inline SVG Technical Favicon (Isometric Cube / Crosshair in Amber & Cyan) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230d1015'/%3E%3Cpath d='M32 10 L52 21.5 L52 42.5 L32 54 L12 42.5 L12 21.5 Z' fill='none' stroke='%2338bdf8' stroke-width='3'/%3E%3Cpath d='M32 10 L32 32 L52 21.5 M32 32 L12 21.5 M32 32 L32 54' fill='none' stroke='%23f59e0b' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%23f59e0b'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Modular Zero-Build Stylesheets -->
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/components.css">
+
+  <!-- Three.js Import Map -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="sr-only" href="#cad-workspace">Skip to main content</a>
+  <!-- ======================================================================
+       TOP HUD NAVBAR
+       ====================================================================== -->
+  <header id="cad-hud" role="banner">
+    <div class="hud-left">
+      <button id="mobile-tree-toggle" class="hud-btn" type="button" aria-label="Toggle Feature Tree" aria-controls="feature-tree-sidebar" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+
+      <a href="#hero" class="hud-brand" aria-label="Billy Christopher Zavellin Home">
+        <svg class="hud-brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 3 L28 10 L28 22 L16 29 L4 22 L4 10 Z" stroke="#38bdf8" stroke-width="2"/>
+          <path d="M16 3 L16 16 L28 10 M16 16 L4 10 M16 16 L16 29" stroke="#f59e0b" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <span class="hud-brand-text">BCZ <span class="hud-brand-slash">//</span> <span class="hud-brand-ext">SLDASM</span></span>
+      </a>
+
+      <div class="hud-projection-badge" aria-hidden="true" title="Third-Angle Projection">
+        <svg class="hud-projection-svg" viewBox="0 0 36 16" stroke-width="1.4">
+          <polygon points="2,4 16,1 16,15 2,12"/>
+          <circle cx="28" cy="8" r="6"/>
+          <circle cx="28" cy="8" r="2.8"/>
+          <line x1="0" y1="8" x2="36" y2="8" stroke-dasharray="2 2"/>
+        </svg>
+        <span>3RD-ANG</span>
+      </div>
+    </div>
+
+    <div class="hud-right">
+      <button id="cmd-palette-trigger" class="hud-btn hud-btn--search" type="button" aria-label="Search commands and projects">
+        <span class="hud-search-label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <span class="hud-search-text" data-i18n="hud.search">Search...</span>
+        </span>
+        <kbd class="hud-kbd">Ctrl+K</kbd>
+      </button>
+
+      <button id="blueprint-toggle" class="hud-btn" type="button" aria-pressed="false" title="Toggle Blueprint Inspection Mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg>
+        <span class="hud-btn-label" data-i18n="hud.blueprint">Blueprint</span>
+      </button>
+
+      <button id="lang-toggle" class="hud-btn" type="button" aria-label="Switch language">EN</button>
+
+      <button id="theme-toggle" class="hud-btn" type="button" aria-label="Toggle color theme" title="Toggle Dark / Light Theme">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+
+      <button id="open-cv-btn" class="hud-btn hud-btn--cv" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg>
+        <span class="hud-btn-label" data-i18n="hud.cv">CV / Resume</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       SOLIDWORKS FEATURE TREE SIDEBAR
+       ====================================================================== -->
+  <div id="feature-tree-backdrop" aria-hidden="true"></div>
+  <aside id="feature-tree-sidebar" aria-label="SOLIDWORKS Feature Manager">
+    <div class="tree-header">
+      <div class="tree-root-info">
+        <div class="tree-root-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 21 7v10l-9 5-9-5V7l9-5Z"/><path d="m12 22V12m0 0 9-5m-9 5L3 7"/></svg>
+        </div>
+        <div style="min-width:0">
+          <div class="tree-root-title" data-i18n="hud.treeTitle">Billy_Portfolio.SLDASM</div>
+          <div class="tree-root-sub" data-i18n="hud.treeSubtitle">FeatureManager Design Tree</div>
+        </div>
+      </div>
+      <button id="feature-tree-close" class="tree-close-btn" type="button" aria-label="Close navigation tree">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <nav id="feature-tree-nav" aria-label="Assembly Feature Tree">
+      <!-- Populated dynamically by JS -->
+    </nav>
+
+    <div class="tree-footer">
+      <span>UNITS: MMGS</span>
+      <span>REV 1.0</span>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       MAIN CAD WORKSPACE
+       ====================================================================== -->
+  <main id="cad-workspace">
+    <div class="workspace-inner">
+
+      <!-- SEC-01 // HERO -->
+      <section id="hero" class="cad-section" data-section="hero" data-rev="REV 1.0" data-dim="SEC-01 // OVERVIEW">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-badge">
+              <span class="hero-badge-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.badge">CSWP-MD Certified · Mechanical Engineering</span>
+            </div>
+
+            <p class="hero-greeting" data-i18n="hero.greeting">Hi, I'm</p>
+            <h1 class="hero-name">Billy Christopher Zavellin</h1>
+            <p class="hero-role" data-i18n="hero.role">Mechanical Design Engineer &amp; Mechatronics Builder</p>
+            <p class="hero-summary" data-i18n="hero.summary">
+              Designing manufacturable mechanisms, tool assemblies, and closed-loop electromechanical prototypes — validated through SOLIDWORKS CAD, failure analysis, and hands-on fabrication.
+            </p>
+
+            <div class="hero-actions">
+              <a id="hero-linkedin-btn" class="btn btn-primary" href="#contact">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                <span data-i18n="hero.ctaLinkedin">LinkedIn Profile</span>
+              </a>
+
+              <button id="hero-cv-btn" class="btn btn-cyan" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h6"/></svg>
+                <span data-i18n="hero.ctaCv">View CV / Resume</span>
+              </button>
+
+              <button id="hero-copy-email-btn" class="btn btn-secondary" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <span data-i18n="hero.ctaEmail">Copy Email</span>
+              </button>
+
+              <a class="btn btn-ghost" href="#projects">
+                <span data-i18n="hero.ctaProjects">Inspect Projects</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </a>
+            </div>
+
+            <a class="hero-scroll-hint" href="#credentials">
+              <span>↓</span>
+              <span data-i18n="hero.scrollHint">Scroll through assembly or press Ctrl+K to jump</span>
+            </a>
+          </div>
+
+          <figure class="hero-portrait-card cad-card">
+            <div class="hero-portrait-frame">
+              <span class="portrait-reticle portrait-reticle--tl" aria-hidden="true"></span>
+              <span class="portrait-reticle portrait-reticle--tr" aria-hidden="true"></span>
+              <span class="portrait-reticle portrait-reticle--bl" aria-hidden="true"></span>
+              <span class="portrait-reticle portrait-reticle--br" aria-hidden="true"></span>
+              <img src="./assets/img/profile-billy.jpg" alt="Billy Christopher Zavellin portrait" width="900" height="1600" loading="eager" fetchpriority="high" decoding="async">
+            </div>
+            <figcaption class="hero-portrait-meta">
+              <span data-i18n="hero.portraitTag">FIG 1.0 // ENGINEER</span>
+              <strong>IDN · ME</strong>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div id="hero-metrics" aria-label="Key Engineering Highlights">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </section>
+
+      <!-- SEC-02 // VERIFIED CREDENTIALS -->
+      <section id="credentials" class="cad-section" data-section="credentials" data-rev="VERIFIED" data-dim="SEC-02 // 7x DASSAULT">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="section-eyebrow" data-i18n="credentials.eyebrow">Verified Credentials</span>
+            <h2 data-i18n="credentials.title">7× Dassault Systèmes SOLIDWORKS Certifications</h2>
+            <p class="section-subtitle" data-i18n="credentials.subtitle">Official CAD credentials led by the CSWP-Mechanical Design professional tier. Copy any ID to verify directly on the 3DEXPERIENCE portal.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="https://3dexperience.virtualtester.com/" target="_blank" rel="noopener noreferrer" data-i18n="credentials.verifyPortal">Verification Portal ↗</a>
+        </div>
+
+        <div id="certifications-grid">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </section>
+
+      <!-- SEC-03 // PROJECTS & CASE STUDIES -->
+      <section id="projects" class="cad-section" data-section="projects" data-rev="ASSEMBLIES" data-dim="SEC-03 // CASE STUDIES">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="section-eyebrow" data-i18n="projects.eyebrow">Engineering Assemblies</span>
+            <h2 data-i18n="projects.title">Featured Case Studies</h2>
+            <p class="section-subtitle" data-i18n="projects.subtitle">Select any assembly to open its structured engineering dossier — covering problem, constraints, design, analysis, and results.</p>
+          </div>
+        </div>
+
+        <div id="project-filters" role="group" aria-label="Filter projects by status">
+          <!-- Populated dynamically by JS (or falls back to buttons with filter keys) -->
+          <button class="filter-btn is-active" type="button" data-filter="all" data-i18n="projects.filterAll">All</button>
+          <button class="filter-btn" type="button" data-filter="completed" data-i18n="projects.filterCompleted">Completed</button>
+          <button class="filter-btn" type="button" data-filter="in-progress" data-i18n="projects.filterInProgress">In Progress</button>
+        </div>
+
+        <div id="active-skill-banner" class="is-hidden" hidden role="status" aria-live="polite">
+          <!-- Populated dynamically when an Evidence-Linked Skill Filter is active -->
+        </div>
+
+        <div id="projects-grid">
+          <!-- Populated dynamically by JS -->
+        </div>
+
+        <div class="supporting-header">
+          <h3 data-i18n="projects.supportingTitle">Supporting Builds &amp; Lab Work</h3>
+          <p data-i18n="projects.supportingSubtitle">Additional CAD parts, fixtures, and coursework documentation.</p>
+        </div>
+
+        <div id="supporting-grid">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </section>
+
+      <!-- SEC-04 // 3D CAD STUDIO VIEWPORT -->
+      <section id="cad-studio" class="cad-section" data-section="cad-studio" data-rev="STL VIEWPORT" data-dim="SEC-04 // 3D INSPECTION">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="section-eyebrow" data-i18n="cad.eyebrow">Interactive Inspection</span>
+            <h2 data-i18n="cad.title">Live 3D CAD Studio (.STL)</h2>
+            <p class="section-subtitle" data-i18n="cad.subtitle">Inspect authentic exported meshes directly in WebGL. Orbit, zoom, toggle wireframe or X-ray overlays, and review bounding dimensions.</p>
+          </div>
+        </div>
+
+        <div id="cad-model-tabs" role="tablist" aria-label="Select 3D STL model">
+          <!-- Populated dynamically by JS -->
+        </div>
+
+        <div class="cad-studio-layout">
+          <div class="cad-viewport-shell cad-card">
+            <div id="cad-viewer-canvas">
+              <div class="cad-canvas-hint" data-i18n="cad.hint">Drag to orbit · Scroll to zoom · Right-drag to pan</div>
+            </div>
+
+            <div id="cad-controls" role="toolbar" aria-label="3D viewport controls">
+              <div class="cad-control-group">
+                <button class="cad-ctrl-btn is-active" type="button" data-cad-mode="shaded" aria-pressed="true" data-i18n="cad.modeShaded">Shaded</button>
+                <button class="cad-ctrl-btn" type="button" data-cad-mode="wireframe" aria-pressed="false" data-i18n="cad.modeWireframe">Wireframe</button>
+                <button class="cad-ctrl-btn" type="button" data-cad-mode="xray" aria-pressed="false" data-i18n="cad.modeXray">X-Ray</button>
+              </div>
+              <div class="cad-control-group">
+                <button id="cad-reset-btn" class="cad-ctrl-btn" type="button" data-i18n="cad.btnReset">Reset View</button>
+                <button id="cad-rotate-btn" class="cad-ctrl-btn is-active" type="button" aria-pressed="true" data-i18n="cad.btnRotate">Auto-Rotate</button>
+                <button id="cad-grid-btn" class="cad-ctrl-btn is-active" type="button" aria-pressed="true" data-i18n="cad.btnGrid">Grid</button>
+              </div>
+            </div>
+          </div>
+
+          <aside id="cad-telemetry" class="cad-card" aria-label="Selected CAD part telemetry">
+            <div class="telemetry-header">
+              <span class="telemetry-label" data-i18n="cad.labelSource">MESH TELEMETRY</span>
+              <h3 id="cad-part-name">Loading .STL...</h3>
+            </div>
+
+            <p id="cad-part-desc">Select a model tab above to inspect real exported CAD geometry.</p>
+
+            <div class="telemetry-specs">
+              <div class="telemetry-row">
+                <span data-i18n="cad.labelTriangles">Triangles</span>
+                <strong id="cad-triangles">—</strong>
+              </div>
+              <div class="telemetry-row">
+                <span data-i18n="cad.labelBbox">Bounding Box</span>
+                <strong id="cad-bbox">—</strong>
+              </div>
+            </div>
+
+            <button id="cad-related-project-btn" class="btn btn-cyan" type="button" data-i18n="cad.btnRelated">Open Related Case Study</button>
+          </aside>
+        </div>
+      </section>
+
+      <!-- SEC-05 // EVIDENCE-LINKED SKILL MATRIX -->
+      <section id="skills" class="cad-section" data-section="skills" data-rev="EVIDENCE-LINKED" data-dim="SEC-05 // MATRIX">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="section-eyebrow" data-i18n="skills.eyebrow">Technical Capabilities</span>
+            <h2 data-i18n="skills.title">Evidence-Linked Skill Matrix</h2>
+            <p class="section-subtitle" data-i18n="skills.subtitle">Click any engineering skill below to cross-highlight matching assemblies and case studies in the portfolio.</p>
+          </div>
+          <span class="mono text-secondary" style="font-size:0.74rem;" data-i18n="skills.hint">Interactive cross-filter</span>
+        </div>
+
+        <div id="skills-matrix">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </section>
+
+      <!-- SEC-06 // CHRONOLOGICAL TIMELINE -->
+      <section id="timeline" class="cad-section" data-section="timeline" data-rev="CHRONOLOGY" data-dim="SEC-06 // EXPERIENCE">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="section-eyebrow" data-i18n="timeline.eyebrow">Track Record</span>
+            <h2 data-i18n="timeline.title">Experience, Competitions &amp; Leadership</h2>
+            <p class="section-subtitle" data-i18n="timeline.subtitle">Engineering roles, national competitions, academic milestones, and technical organization leadership.</p>
+          </div>
+        </div>
+
+        <div id="timeline-list">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </section>
+
+      <!-- SEC-07 // CONTACT & DISPATCH HUB -->
+      <section id="contact" class="cad-section" data-section="contact" data-rev="DISPATCH" data-dim="SEC-07 // CONTACT">
+        <div class="section-head">
+          <div class="section-head-copy">
+            <span class="section-eyebrow" data-i18n="contact.eyebrow">Open For Engineering Opportunities</span>
+            <h2 data-i18n="contact.title">Get in Touch</h2>
+            <p class="section-subtitle" data-i18n="contact.subtitle">Interested in mechanical design, CAD engineering, product development, or R&amp;D collaboration? Reach out directly via email or LinkedIn.</p>
+          </div>
+        </div>
+
+        <div class="contact-card cad-card">
+          <div class="contact-grid">
+            <div>
+              <span class="mono text-amber" style="font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase;" data-i18n="contact.labelEmail">Direct Public Email</span>
+              <div class="contact-email-box">
+                <span id="contact-email-display">billyzavellin6097@gmail.com</span>
+                <button id="contact-copy-email" class="btn btn-secondary btn-sm" type="button" data-i18n="contact.btnCopy">Copy</button>
+              </div>
+
+              <div class="contact-actions">
+                <a id="contact-mailto" class="btn btn-primary" href="mailto:billyzavellin6097@gmail.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                  <span data-i18n="contact.btnMail">Send Email</span>
+                </a>
+                <a id="contact-linkedin" class="btn btn-cyan" href="#contact">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                  <span data-i18n="contact.btnLinkedin">Connect on LinkedIn</span>
+                </a>
+                <button id="contact-cv-btn" class="btn btn-secondary" type="button" data-i18n="contact.btnCv">Open Printable CV</button>
+              </div>
+            </div>
+
+            <div class="contact-side-panel">
+              <span class="contact-side-title">DISPATCH // NOTE</span>
+              <p data-i18n="contact.privacyNote">For privacy, personal phone details are omitted from this public web portfolio. Email and LinkedIn messages are checked daily.</p>
+              <div class="mono text-cyan">STATUS: AVAILABLE FOR COLLABORATION</div>
+            </div>
+          </div>
+
+          <div class="contact-meta-footer">
+            <span data-i18n="contact.footerMeta">Billy Christopher Zavellin · Precision CAD Studio Portfolio</span>
+            <span>HTML · CSS · ES Modules · Three.js</span>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ======================================================================
+       FIXED BOTTOM LIVE CAD STATUS BAR
+       ====================================================================== -->
+  <footer id="cad-status-bar" role="contentinfo">
+    <div class="status-group">
+      <span class="status-segment">
+        <span class="status-led" aria-hidden="true"></span>
+        <span data-i18n="status.activeNodeLabel">NODE:</span>
+        <span id="status-active-node">hero</span>
+      </span>
+      <span id="status-coords" class="status-segment">X: 0.0  Y: 0.0</span>
+    </div>
+
+    <div class="status-group">
+      <span id="status-filter-state" class="status-segment" data-i18n="status.filterNone">FILTER: NONE</span>
+      <span id="status-blueprint-state" class="status-segment" data-i18n="status.blueprintOff">BLUEPRINT: OFF</span>
+      <span id="status-scroll-pct" class="status-segment">0%</span>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       OVERLAYS & MODALS
+       ====================================================================== -->
+
+  <!-- Project Case Study Slide-Over Drawer -->
+  <div id="project-drawer" hidden role="dialog" aria-modal="true" aria-label="Project Case Study">
+    <div id="drawer-backdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-topbar">
+        <span class="drawer-topbar-meta">CASE STUDY // ENGINEERING DOSSIER</span>
+        <button id="drawer-close" type="button" data-i18n="drawer.close">Close [Esc]</button>
+      </div>
+      <div id="drawer-content">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Printable CV Preview Modal -->
+  <div id="cv-modal" hidden role="dialog" aria-modal="true" aria-label="Curriculum Vitae Preview">
+    <div id="cv-modal-backdrop"></div>
+    <div class="cv-modal-dialog">
+      <div class="cv-modal-toolbar">
+        <span class="cv-modal-title" data-i18n="cv.title">Curriculum Vitae — Billy Christopher Zavellin</span>
+        <div class="cv-modal-actions">
+          <button id="cv-print-btn" class="btn btn-primary btn-sm" type="button" data-i18n="cv.print">Print / Save PDF</button>
+          <a id="cv-newtab-link" class="btn btn-secondary btn-sm" href="./cv.html" target="_blank" rel="noopener noreferrer" data-i18n="cv.newTab">Open New Tab ↗</a>
+          <button id="cv-modal-close" class="btn btn-ghost btn-sm" type="button" aria-label="Close CV modal">✕</button>
+        </div>
+      </div>
+      <iframe id="cv-iframe" src="./cv.html" title="Billy Christopher Zavellin Printable CV"></iframe>
+    </div>
+  </div>
+
+  <!-- Command Palette (Ctrl+K) -->
+  <div id="command-palette" hidden role="dialog" aria-modal="true" aria-label="Command Palette">
+    <div id="cmd-backdrop"></div>
+    <div class="cmd-dialog">
+      <div class="cmd-input-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="cmd-input" type="text" autocomplete="off" spellcheck="false" placeholder="Search projects, skills, credentials, or commands..." aria-label="Search projects, skills, credentials, or commands" data-i18n="cmd.placeholder">
+        <button id="cmd-close" type="button" aria-label="Close command palette">ESC</button>
+      </div>
+      <div id="cmd-results" role="listbox" aria-label="Command search results">
+        <!-- Populated dynamically by JS -->
+      </div>
+      <div class="cmd-footer" data-i18n="cmd.hint">↑↓ Navigate · Enter Open · Esc Close</div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Image Lightbox Modal -->
+  <div id="lightbox-modal" hidden role="dialog" aria-modal="true" aria-label="Image preview">
+    <div id="lightbox-backdrop"></div>
+    <button id="lightbox-close" type="button" aria-label="Close image preview">✕</button>
+    <figure class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="Expanded engineering preview">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Modular Zero-Build ES Entry Point -->
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
