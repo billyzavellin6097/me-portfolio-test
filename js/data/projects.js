@@ -37,7 +37,7 @@ export const FEATURED_PROJECTS = [
       { label: { en: 'Container Range', id: 'Rentang Wadah' }, value: '240 ml – 1.5 L' },
       { label: { en: 'Volume Reduction', id: 'Reduksi Volume' }, value: '~80% (~20% final)' },
       { label: { en: 'ISC 2026 Result', id: 'Hasil ISC 2026' }, value: 'Rank 14 / Top 20' },
-      { label: { en: 'Actuation', id: 'Penggerak' }, value: 'Manual Lever Press' }
+      { label: { en: 'Team Size', id: 'Ukuran Tim' }, value: '5 Members' }
     ],
     problem: {
       en: 'Household and campus waste bins fill rapidly with uncrushed PET bottles (240 ml–1.5 L) and metal beverage cans, inflating storage footprint and collection frequency.',
@@ -48,8 +48,8 @@ export const FEATURED_PROJECTS = [
       id: 'Pengoperasian manual satu orang tanpa listrik; kompatibel untuk botol plastik maupun kaleng logam; dapat dibuat dengan proses bengkel standar; biaya terkendali melalui BOM/BOQ dan jadwal dengan S-Curve.'
     },
     design: {
-      en: 'Developed a rigid lever-press mechanism in SOLIDWORKS with guided crushing travel, ergonomic handle leverage, and removable base clearance tailored for containers from 240 ml cups/bottles up to 1.5 L bottles and metal cans.',
-      id: 'Merancang mekanisme tuas tekan kaku di SOLIDWORKS dengan lintasan pres terarah, lengan tuas ergonomis, dan ruang alas yang mendukung wadah mulai 240 ml hingga botol 1,5 L serta kaleng logam.'
+      en: 'With a 5-member team, developed a rigid lever-press mechanism in SOLIDWORKS with guided crushing travel, ergonomic handle leverage, and removable base clearance tailored for containers from 240 ml cups/bottles up to 1.5 L bottles and metal cans.',
+      id: 'Bersama tim beranggotakan 5 orang, merancang mekanisme tuas tekan kaku di SOLIDWORKS dengan lintasan pres terarah, lengan tuas ergonomis, dan ruang alas yang mendukung wadah mulai 240 ml hingga botol 1,5 L serta kaleng logam.'
     },
     analysis: {
       en: 'Applied ASTM D638-referenced empirical yield calculations to size structural linkages and pivot regions safely under manual crushing loads, paired with structured BOM/BOQ costing and S-Curve planning vs. realization monitoring.',
@@ -111,8 +111,8 @@ export const FEATURED_PROJECTS = [
       { label: { en: 'CAD Deliverable', id: 'Model CAD' }, value: 'Velg_Gokart_Ring5.SLDPRT' }
     ],
     problem: {
-      en: 'A Ring-5 Go-Kart wheel rim experienced in-service structural failure. An evidence-driven investigation was required to identify the material grade, fracture characteristics, and root cause before proposing a redesigned geometry.',
-      id: 'Velg roda Go-Kart Ring-5 mengalami kegagalan struktur saat pemakaian. Diperlukan investigasi berbasis bukti untuk mengidentifikasi jenis material, karakteristik patahan, dan akar penyebab sebelum menyusun desain ulang.'
+      en: 'A Polykarting Polban Ring-5 aluminum Go-Kart wheel rim (A356-T6) experienced in-service structural failure. An evidence-driven investigation was required to identify the material grade, fracture characteristics, and root cause before proposing a redesigned geometry.',
+      id: 'Velg aluminium Go-Kart Ring-5 Polykarting Polban (A356-T6) mengalami kegagalan struktur saat pemakaian. Diperlukan investigasi berbasis bukti untuk mengidentifikasi jenis material, karakteristik patahan, dan akar penyebab sebelum menyusun desain ulang.'
     },
     constraints: {
       en: 'Follow a systematic ISO 5807 investigative flowchart; rely strictly on measured laboratory data (visual/macro, chemical composition, hardness, and microstructure); retain Ring-5 mounting compatibility in the redesigned CAD model.',
@@ -123,8 +123,8 @@ export const FEATURED_PROJECTS = [
       id: 'Merekonstruksi geometri velg yang rusak dan menyusun model desain ulang (`Velg_Gokart_Ring5.SLDPRT`) untuk memperbaiki zona konsentrasi tegangan serta kelemahan struktural hasil temuan fraktografi.'
     },
     analysis: {
-      en: 'Executed macro-fractography inspection, OES spectrometry chemical composition testing, Micro-Vickers hardness evaluation (measured 57.8 HV), and annotated optical metallography to correlate microstructural features with the observed crack initiation and fracture path.',
-      id: 'Melakukan inspeksi makro-fraktografi, uji komposisi kimia spektrometri OES, pengujian kekerasan Micro-Vickers (terukur 57,8 HV), serta pengamatan metalografi optik beranotasi untuk mengaitkan struktur mikro dengan awal retak dan arah patahan.'
+      en: 'Executed macro-fractography inspection, OES spectrometry chemical composition testing, Micro-Vickers hardness evaluation (measured 57.8 HV), NaOH-etched optical metallography, and static, impact, and drop-test FEA load checks to correlate microstructural features with crack initiation and fracture path.',
+      id: 'Melakukan inspeksi makro-fraktografi, uji komposisi kimia spektrometri OES, pengujian kekerasan Micro-Vickers (terukur 57,8 HV), metalografi optik etsa NaOH, serta simulasi FEA statis, impact, dan drop-test untuk mengaitkan struktur mikro dengan awal retak dan arah patahan.'
     },
     results: {
       en: 'Delivered a complete ISO 5807 investigative workflow, annotated metallography documentation, hardness baseline (57.8 HV), and SolidWorks redesign part ready for comparative structural review.',
@@ -356,14 +356,14 @@ export const SUPPORTING_PROJECTS = [
     slug: 'crimping-pliers',
     year: '2025',
     status: 'completed',
-    category: { en: 'Design Project 1 · CAD', id: 'Proyek Perancangan 1 · CAD' },
+    category: { en: 'Design Project 1 · Sem. 3 (AB)', id: 'Proyek Perancangan 1 · Sem. 3 (AB)' },
     title: {
       en: 'Crimping Pliers & Wire Stripper Assembly',
       id: 'Assembly Tang Crimping & Pengupas Kabel'
     },
     summary: {
-      en: 'Multi-part SOLIDWORKS assembly, 2D fabrication drawings, and forging material/process identification for ergonomic hand-tool jaws and linkage.',
-      id: 'Assembly SOLIDWORKS multi-part, gambar kerja 2D, serta identifikasi material dan proses tempa untuk rahang serta lengan perkakas tangan ergonomis.'
+      en: 'Multi-part SOLIDWORKS assembly, 2D fabrication drawings, and forging material/process study for hand-tool jaws and linkages (Aug–Dec 2025).',
+      id: 'Assembly SOLIDWORKS multi-komponen, gambar kerja 2D, serta identifikasi material dan proses tempa untuk rahang serta lengan perkakas tangan (Agu–Des 2025).'
     },
     coverImage: './assets/img/crimping-jaw.jpg',
     cadModelId: null,
@@ -371,53 +371,35 @@ export const SUPPORTING_PROJECTS = [
     tools: ['SOLIDWORKS', '2D Drafting', 'Forging Process Study']
   },
   {
-    slug: 'soapbox-steering',
-    year: '2024',
-    status: 'completed',
-    category: { en: 'Vehicle Mechanism · CAD', id: 'Mekanisme Kendaraan · CAD' },
-    title: {
-      en: 'SOAPBOX 24 Ackermann Steering System',
-      id: 'Sistem Kemudi Ackermann SOAPBOX 24'
-    },
-    summary: {
-      en: 'Parametric SOLIDWORKS modeling of Ackermann steering geometry, knuckle brackets, tie rods, and rod-end assemblies for a gravity soapbox racer.',
-      id: 'Pemodelan parametrik SOLIDWORKS untuk geometri kemudi Ackermann, knuckle bracket, tie rod, dan assembly rod-end pada kendaraan soapbox.'
-    },
-    coverImage: null,
-    cadModelId: null,
-    skillIds: ['solidworks', 'gdt-drafting', 'dfm-assembly', 'engineering-calc'],
-    tools: ['SOLIDWORKS', 'Ackermann Geometry', 'Assembly Mates']
-  },
-  {
-    slug: 'pkm-pellet-machine',
+    slug: 'soapbox-manufacturing',
     year: '2025',
     status: 'completed',
-    category: { en: 'PKM Proposal · Agrotech', id: 'Proposal PKM · Agroteknologi' },
+    category: { en: 'Manufacturing · Competition', id: 'Manufaktur · Kompetisi' },
     title: {
-      en: 'Fermented Fish Feed Pellet Mixer-Extruder',
-      id: 'Mesin Mixer-Ekstruder Pelet Pakan Ikan Fermentasi'
+      en: 'POLBAN Soapbox Team — Manufacturing Division',
+      id: 'Tim Soapbox POLBAN — Divisi Manufaktur'
     },
     summary: {
-      en: 'PKM 2025/2026 concept design integrating mixing and extrusion for fermented rice-bran and banana-stem fish feed pellets, including capacity sizing and BOM.',
-      id: 'Desain konsep PKM 2025/2026 yang memadukan pencampuran dan ekstrusi pakan ikan berbahan dedak padi & batang pisang fermentasi, lengkap dengan sizing kapasitas dan BOM.'
+      en: 'Assisted workshop fabrication and assembly of the team soapbox car entered in the Pasar Seni ITB Soapbox Race at Sabuga ITB, Bandung (Sem. 3: Aug–Oct 2025; race day Oct 18, 2025).',
+      id: 'Membantu fabrikasi bengkel dan perakitan produksi mobil soapbox tim untuk Lomba Kereta Peti Sabun Pasar Seni ITB di Sabuga ITB, Bandung (Sem. 3: Agu–Okt 2025; lomba 18 Okt 2025).'
     },
     coverImage: null,
     cadModelId: null,
-    skillIds: ['solidworks', 'dfm-assembly', 'engineering-calc', 'bom-project-mgmt'],
-    tools: ['SOLIDWORKS', 'Concept Engineering', 'BOM Planning']
+    skillIds: ['dfm-assembly'],
+    tools: ['Workshop Fabrication', 'Mechanical Assembly', 'Sabuga ITB 2025']
   },
   {
     slug: 'aslab-3d-turntable',
     year: '2026',
     status: 'completed',
-    category: { en: 'ASLAB 3D Printing · Lab Support', id: 'ASLAB 3D Printing · Dukungan Lab' },
+    category: { en: 'Digital FABLAB · R&D to Vice GM', id: 'Digital FABLAB · R&D ke Vice GM' },
     title: {
-      en: 'Revopoint POP3 Turntable & SKPI CAD Support',
-      id: 'Turntable Revopoint POP3 & Dukungan SKPI CAD'
+      en: 'Revopoint POP3 Turntable, Outreach & SKPI CAD Training',
+      id: 'Turntable Revopoint POP3, Pengmas & Pelatihan SKPI CAD'
     },
     summary: {
-      en: 'FDM-printed inner/outer rotary rings for the lab 3D scanner turntable, mass-production filament planning, and SKPI assistantship (CSWA-MD & CSWPA-Sheet Metal).',
-      id: 'Cincin dalam/luar cetak FDM untuk turntable pemindai 3D laboratorium, perencanaan filamen produksi massal, dan pendampingan SKPI (CSWA-MD & CSWPA-Sheet Metal).'
+      en: 'R&D 3D Printing (Sep 2025–Jun 2026): printed Revopoint POP3 rotary rings and taught Tinkercad/3D printer maintenance in Desa Ciwaruga. Vice GM (Jun 2026–Present): manages FDM filament planning and SKPI CAD training (CSWA-MD & CSWPA-Sheet Metal).',
+      id: 'R&D 3D Printing (Sep 2025–Jun 2026): mencetak cincin turntable Revopoint POP3 dan melatih Tinkercad/perawatan 3D printer di Desa Ciwaruga. Vice GM (Jun 2026–Sekarang): mengelola perencanaan filamen FDM dan pelatihan SKPI CAD (CSWA-MD & CSWPA-Sheet Metal).'
     },
     coverImage: null,
     cadModelId: null,
@@ -430,7 +412,7 @@ export const SUPPORTING_PROJECTS = [
       'fdm-3d-printing',
       'bom-project-mgmt'
     ],
-    tools: ['Revopoint POP3', 'FDM 3D Printing', 'SKPI CAD Mentoring']
+    tools: ['Revopoint POP3', 'FDM 3D Printing', 'SKPI CAD Training']
   }
 ];
 

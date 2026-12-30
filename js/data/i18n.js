@@ -17,7 +17,7 @@ export const I18N = {
     'hero.badge': 'PORTFOLIO // D-IV TPKM POLBAN',
     'hero.greeting': 'Billy Christopher Zavellin',
     'hero.role': 'Mechanical Design & Engineering Student — CAD, Failure Analysis, Reverse Engineering & Mechatronics',
-    'hero.summary': 'Undergraduate at Politeknik Negeri Bandung (2024–2028) building verifiable mechanical hardware, simulation-backed designs, and 3D-printed prototypes. CSWP-MD certified, ISC 2026 Top 20 Tool Design finalist, and 2026 HMJTM POLBAN Chair.',
+    'hero.summary': 'D-IV TPKM student at Politeknik Negeri Bandung (GPA 3.36 / 4.00, 2024–2028) working on CAD, failure analysis, reverse engineering, and 3D-printed prototypes. CSWP-MD certified, ISC 2026 Top 20 Tool Design finalist, Vice General Manager of Digital FABLAB POLBAN, and 2026 HMJTM POLBAN Chair.',
     'hero.ctaLinkedin': 'LinkedIn Profile',
     'hero.ctaCv': 'View CV',
     'hero.ctaEmail': 'Email Me',
@@ -99,7 +99,7 @@ export const I18N = {
     // Timeline
     'timeline.eyebrow': '05 // EXPERIENCE & EDUCATION',
     'timeline.title': 'Leadership, Lab & Academic Timeline',
-    'timeline.subtitle': 'Student leadership, 3D printing laboratory assistantship, oversight duties, scholarships, and national event roles at POLBAN.',
+    'timeline.subtitle': 'Digital FABLAB roles, HMJTM leadership, POLBAN Soapbox manufacturing, MPM Kema, scholarships, and non-profit community work.',
 
     // Contact
     'contact.eyebrow': '06 // CONTACT',
@@ -174,7 +174,7 @@ export const I18N = {
     'hero.badge': 'PORTOFOLIO // D-IV TPKM POLBAN',
     'hero.greeting': 'Billy Christopher Zavellin',
     'hero.role': 'Mahasiswa Desain & Rekayasa Mekanik — CAD, Analisis Kegagalan, Reverse Engineering & Mekatronika',
-    'hero.summary': 'Mahasiswa Politeknik Negeri Bandung (2024–2028) yang merancang perangkat mekanik terukur, desain berbasis simulasi, dan prototipe cetak 3D. Tersertifikasi CSWP-MD, Finalis Top 20 Tool Design ISC 2026, serta Ketua HMJTM POLBAN 2026.',
+    'hero.summary': 'Mahasiswa D-IV TPKM Politeknik Negeri Bandung (IPK 3,36 / 4,00; 2024–2028) yang mengerjakan desain CAD, analisis kegagalan, reverse engineering, dan prototipe cetak 3D. Tersertifikasi CSWP-MD, Finalis Top 20 Tool Design ISC 2026, Vice General Manager Digital FABLAB POLBAN, serta Ketua HMJTM POLBAN 2026.',
     'hero.ctaLinkedin': 'Profil LinkedIn',
     'hero.ctaCv': 'Lihat CV',
     'hero.ctaEmail': 'Kirim Email',
@@ -256,7 +256,7 @@ export const I18N = {
     // Timeline
     'timeline.eyebrow': '05 // PENGALAMAN & PENDIDIKAN',
     'timeline.title': 'Kepemimpinan, Lab & Riwayat Akademik',
-    'timeline.subtitle': 'Peran kepemimpinan mahasiswa, asisten laboratorium 3D printing, pengawasan organisasi, beasiswa, dan kepanitiaan nasional di POLBAN.',
+    'timeline.subtitle': 'Peran di Digital FABLAB, kepemimpinan HMJTM, manufaktur Tim Soapbox POLBAN, MPM Kema, beasiswa, dan kegiatan komunitas non-profit.',
 
     // Contact
     'contact.eyebrow': '06 // KONTAK',

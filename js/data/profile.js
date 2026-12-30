@@ -23,8 +23,8 @@ export const PROFILE_DATA = {
     },
     {
       value: '2026',
-      label: { en: 'HMJTM POLBAN Chair', id: 'Ketua HMJTM POLBAN' },
-      sub: { en: 'D-IV TPKM (2024–2028)', id: 'D-IV TPKM (2024–2028)' }
+      label: { en: 'HMJTM Chair & FABLAB', id: 'Ketua HMJTM & FABLAB' },
+      sub: { en: 'GPA 3.36 · D-IV TPKM', id: 'IPK 3,36 · D-IV TPKM' }
     }
   ],
 
@@ -142,7 +142,7 @@ export const PROFILE_DATA = {
       skills: [
         {
           id: 'solidworks',
-          name: { en: 'SOLIDWORKS (CSWP-MD)', id: 'SOLIDWORKS (CSWP-MD)' },
+          name: { en: 'SOLIDWORKS (CSWP-MD), AutoCAD & Inventor', id: 'SOLIDWORKS (CSWP-MD), AutoCAD & Inventor' },
           level: { en: 'Certified Pro', id: 'Tersertifikasi Pro' },
           projectIds: [
             'eco-crush',
@@ -151,8 +151,6 @@ export const PROFILE_DATA = {
             'pid-egg-incubator',
             'cae-prosthetic-blade',
             'crimping-pliers',
-            'soapbox-steering',
-            'pkm-pellet-machine',
             'aslab-3d-turntable'
           ]
         },
@@ -160,18 +158,17 @@ export const PROFILE_DATA = {
           id: 'gdt-drafting',
           name: { en: 'GD&T & 2D Technical Drawings', id: 'GD&T & Gambar Teknik 2D' },
           level: { en: 'Proficient', id: 'Mahir' },
-          projectIds: ['eco-crush', 'reverse-engineering', 'crimping-pliers', 'soapbox-steering']
+          projectIds: ['eco-crush', 'reverse-engineering', 'crimping-pliers']
         },
         {
           id: 'dfm-assembly',
-          name: { en: 'DFM / Assembly Architecture', id: 'DFM / Arsitektur Assembly' },
+          name: { en: 'DFM/DFMA & Pahl-Beitz / Ullman', id: 'DFM/DFMA & Pahl-Beitz / Ullman' },
           level: { en: 'Proficient', id: 'Mahir' },
           projectIds: [
             'eco-crush',
             'pid-egg-incubator',
             'crimping-pliers',
-            'soapbox-steering',
-            'pkm-pellet-machine',
+            'soapbox-manufacturing',
             'aslab-3d-turntable'
           ]
         },
@@ -207,14 +204,12 @@ export const PROFILE_DATA = {
         },
         {
           id: 'engineering-calc',
-          name: { en: 'Analytical Sizing & Yield Calculations', id: 'Perhitungan Kekuatan & Dimensi' },
+          name: { en: 'Yield Sizing, MATLAB & Mathcad Prime', id: 'Sizing Luluh, MATLAB & Mathcad Prime' },
           level: { en: 'Proficient', id: 'Mahir' },
           projectIds: [
             'eco-crush',
             'gokart-failure-analysis',
-            'cae-prosthetic-blade',
-            'soapbox-steering',
-            'pkm-pellet-machine'
+            'cae-prosthetic-blade'
           ]
         }
       ]
@@ -255,14 +250,14 @@ export const PROFILE_DATA = {
       skills: [
         {
           id: 'arduino-pid',
-          name: { en: 'Arduino & Hardware Timer PID', id: 'Arduino & PID Timer Perangkat Keras' },
+          name: { en: 'Arduino Timer2 PID & Python Post-Proc.', id: 'Arduino Timer2 PID & Python Post-Proc.' },
           level: { en: 'Applied', id: 'Terapan' },
           projectIds: ['pid-egg-incubator']
         },
         {
           id: 'plc-pneumatics',
-          name: { en: 'PLC & Electro-Pneumatics', id: 'PLC & Elektro-Pneumatik' },
-          level: { en: 'Coursework', id: 'Praktikum' },
+          name: { en: 'PLC & Electro-Pneumatics (FluidSIM)', id: 'PLC & Elektro-Pneumatik (FluidSIM)' },
+          level: { en: 'Practicum', id: 'Praktikum' },
           projectIds: []
         },
         {
@@ -279,14 +274,14 @@ export const PROFILE_DATA = {
       skills: [
         {
           id: 'cnc-gcode',
-          name: { en: 'CNC Turning/Milling & G-Code', id: 'CNC Bubut/Frais & G-Code' },
-          level: { en: 'Coursework', id: 'Praktikum' },
+          name: { en: 'CNC, G-Code (CIMCO Edit) & Gearbox/FAG Bearing', id: 'CNC, G-Code (CIMCO Edit) & Gearbox/Bearing FAG' },
+          level: { en: 'Practicum', id: 'Praktikum' },
           projectIds: []
         },
         {
           id: 'cam-cimatron',
           name: { en: 'CAM Programming (Cimatron)', id: 'Pemrograman CAM (Cimatron)' },
-          level: { en: 'Coursework', id: 'Praktikum' },
+          level: { en: 'Practicum', id: 'Praktikum' },
           projectIds: []
         },
         {
@@ -297,7 +292,6 @@ export const PROFILE_DATA = {
             'eco-crush',
             'reverse-engineering',
             'pid-egg-incubator',
-            'pkm-pellet-machine',
             'aslab-3d-turntable'
           ]
         }
@@ -307,33 +301,72 @@ export const PROFILE_DATA = {
 
   timeline: [
     {
-      period: { en: '2026 – Present', id: '2026 – Sekarang' },
+      period: { en: 'Jun 2026 – Present', id: 'Jun 2026 – Sekarang' },
+      category: { en: 'Laboratory', id: 'Laboratorium' },
+      title: {
+        en: 'Vice General Manager — Digital FABLAB POLBAN',
+        id: 'Vice General Manager — Digital FABLAB POLBAN'
+      },
+      org: 'Digital FABLAB, Politeknik Negeri Bandung',
+      description: {
+        en: 'Manage lab subdivisions, resource allocation, mass-production FDM filament planning, and SKPI CAD certification training (CSWA-MD & CSWPA-Sheet Metal) for graduating students.',
+        id: 'Mengelola sub-divisi lab, alokasi sumber daya, perencanaan filamen produksi massal FDM, dan pelatihan sertifikasi CAD SKPI (CSWA-MD & CSWPA-Sheet Metal) bagi mahasiswa tingkat akhir.'
+      }
+    },
+    {
+      period: { en: 'Jan 2026 – Dec 2026', id: 'Jan 2026 – Des 2026' },
       category: { en: 'Leadership', id: 'Kepemimpinan' },
       title: {
-        en: 'Chair of Mechanical Engineering Student Association (Ketua HMJTM POLBAN)',
-        id: 'Ketua Himpunan Mahasiswa Jurusan Teknik Mesin (HMJTM POLBAN)'
+        en: 'Chairman — HMJTM POLBAN',
+        id: 'Ketua Himpunan — HMJTM POLBAN'
       },
       org: 'HMJTM — Politeknik Negeri Bandung',
       description: {
-        en: 'Leading association departments, strategic work programs, institutional delegate representation, and coordination of Mecha Expo 2026.',
-        id: 'Memimpin departemen himpunan, mengarahkan program kerja strategis, menjadi delegasi resmi jurusan, serta mengoordinasikan Mecha Expo 2026.'
+        en: 'Directed internal departments, annual program schedules, and Mecha Expo 2026; acted as official delegate in institutional and external forums.',
+        id: 'Memimpin departemen internal, jadwal program tahunan, dan Mecha Expo 2026; menjadi delegasi resmi di forum internal dan eksternal.'
       }
     },
     {
-      period: { en: '2025 – Present', id: '2025 – Sekarang' },
+      period: { en: 'Sep 2025 – Jun 2026', id: 'Sep 2025 – Jun 2026' },
       category: { en: 'Laboratory', id: 'Laboratorium' },
       title: {
-        en: 'Laboratory Assistant (ASLAB) — 3D Printing & SKPI CAD',
-        id: 'Asisten Laboratorium (ASLAB) — 3D Printing & SKPI CAD'
+        en: 'R&D Team Member (3D Printing Focus) — Digital FABLAB',
+        id: 'Anggota Tim R&D (Fokus 3D Printing) — Digital FABLAB'
       },
-      org: 'Politeknik Negeri Bandung (POLBAN)',
+      org: 'Digital FABLAB, Politeknik Negeri Bandung',
       description: {
-        en: 'Managing FDM mass-production filament planning, engineering the Revopoint POP3 rotary turntable components, and supporting SKPI CSWA-MD & CSWPA-Sheet Metal certification programs.',
-        id: 'Mengelola perencanaan filamen produksi massal FDM, merancang komponen turntable pemindai 3D Revopoint POP3, serta mendukung program SKPI CSWA-MD & CSWPA-Sheet Metal.'
+        en: 'Modeled and printed Revopoint POP3 rotary turntable rings (scanner-turntable.stl) and taught Tinkercad 3D modeling & 3D printer maintenance in Desa Ciwaruga community service.',
+        id: 'Merancang dan mencetak cincin turntable Revopoint POP3 (scanner-turntable.stl) serta melatih Tinkercad dan perawatan 3D printer dalam program Pengabdian Masyarakat Desa Ciwaruga.'
       }
     },
     {
-      period: { en: '2024 – 2028', id: '2024 – 2028' },
+      period: { en: 'Aug 2025 – Oct 2025', id: 'Agu 2025 – Okt 2025' },
+      category: { en: 'Competition', id: 'Kompetisi' },
+      title: {
+        en: 'Manufacturing Division Member — POLBAN Soapbox Team',
+        id: 'Anggota Divisi Manufaktur — Tim Soapbox POLBAN'
+      },
+      org: 'Pasar Seni ITB Soapbox Race (Sabuga ITB)',
+      description: {
+        en: 'Assisted workshop fabrication and assembly of the team soapbox car raced at Sabuga ITB on Oct 18, 2025 (Sem. 3).',
+        id: 'Membantu fabrikasi bengkel dan perakitan mobil soapbox tim yang berlomba di Sabuga ITB pada 18 Okt 2025 (Sem. 3).'
+      }
+    },
+    {
+      period: { en: 'Jan 2025 – Dec 2026', id: 'Jan 2025 – Des 2026' },
+      category: { en: 'Governance', id: 'Organisasi' },
+      title: {
+        en: 'Staff, BUU Commission — MPM Kema POLBAN',
+        id: 'Staf Komisi BUU — MPM Kema POLBAN'
+      },
+      org: 'Majelis Perwakilan Mahasiswa (MPM Kema) POLBAN',
+      description: {
+        en: 'Gathered student feedback on campus facilities and policies and coordinated communication across student activity units (UKM).',
+        id: 'Menghimpun aspirasi mahasiswa terkait fasilitas/kebijakan kampus dan mengoordinasikan komunikasi lintas UKM.'
+      }
+    },
+    {
+      period: { en: 'Aug 2024 – Aug 2028', id: 'Agu 2024 – Agu 2028' },
       category: { en: 'Education', id: 'Pendidikan' },
       title: {
         en: 'D-IV Mechanical Design & Construction Engineering (TPKM)',
@@ -341,47 +374,34 @@ export const PROFILE_DATA = {
       },
       org: 'Politeknik Negeri Bandung (POLBAN)',
       description: {
-        en: 'Core coursework spanning CAD, CAE/FEA, Failure Analysis, Reverse Engineering, CNC/CAM, Heat Transfer, Mechatronics, and Design Projects 1–2.',
-        id: 'Mata kuliah inti meliputi CAD, CAE/FEA, Analisis Kegagalan, Reverse Engineering, CNC/CAM, Perpindahan Panas, Mekatronika, serta Proyek Perancangan 1–2.'
-      }
-    },
-    {
-      period: { en: '2025 – 2026', id: '2025 – 2026' },
-      category: { en: 'Governance', id: 'Pengawasan' },
-      title: {
-        en: 'Oversight & BUU Commission Staff',
-        id: 'Staf Komisi Pengawasan & BUU'
-      },
-      org: 'Student Representative Assembly (MPMM / MPM POLBAN)',
-      description: {
-        en: 'Evaluating executive student organization programs and supporting cross-UKM oversight and coordination.',
-        id: 'Mengevaluasi pelaksanaan program kerja eksekutif mahasiswa serta mendukung koordinasi dan pengawasan lintas UKM.'
+        en: 'GPA 3.36 / 4.00 (81 credits, Jul 2026 transcript). Coursework covers CAD, CAE/FEA, Failure Analysis, Reverse Engineering, CNC/CAM, Heat Transfer, Mechatronics, and Design Projects 1–2.',
+        id: 'IPK 3,36 / 4,00 (81 SKS, transkrip Jul 2026). Mata kuliah mencakup CAD, CAE/FEA, Analisis Kegagalan, Reverse Engineering, CNC/CAM, Perpindahan Panas, Mekatronika, dan Proyek Perancangan 1–2.'
       }
     },
     {
       period: { en: '2025 – 2026', id: '2025 – 2026' },
       category: { en: 'Scholarship', id: 'Beasiswa' },
       title: {
-        en: 'Awardee — Beasiswa BENSIN Batch 5',
+        en: 'Beasiswa BENSIN Batch 5 Recipient',
         id: 'Penerima Beasiswa BENSIN Batch 5'
       },
       org: 'Ikatan Alumni Mesin (IAM POLBAN)',
       description: {
-        en: 'Alumni scholarship recipient recognized for commitment to mechanical engineering initiatives and campus contribution.',
-        id: 'Penerima beasiswa alumni mesin atas komitmen dalam pengembangan inisiatif teknologi rekayasa mesin dan kontribusi kampus.'
+        en: 'Mechanical engineering alumni scholarship recipient at Politeknik Negeri Bandung.',
+        id: 'Penerima beasiswa alumni Teknik Mesin Politeknik Negeri Bandung.'
       }
     },
     {
-      period: { en: '2023 – 2025', id: '2023 – 2025' },
-      category: { en: 'Outreach & Events', id: 'Edukasi & Acara' },
+      period: { en: '2022 – 2026', id: '2022 – 2026' },
+      category: { en: 'Outreach & Non-Profit', id: 'Edukasi & Non-Profit' },
       title: {
-        en: 'Speaker (LKMM-TM) & National Event Committee (Jingle Wave & Tenacity)',
-        id: 'Pemateri (LKMM-TM) & Panitia Acara Nasional (Jingle Wave & Tenacity)'
+        en: 'LKMM-TM Speaker (2026) & Community Youth Leadership',
+        id: 'Pemateri LKMM-TM (2026) & Komunitas Pemuda (Non-Profit)'
       },
-      org: 'POLBAN / SMAN 25 Bandung',
+      org: 'POLBAN / Brigade Community / ARISE GII',
       description: {
-        en: 'Delivered student leadership sessions and helped plan and execute national youth programs reaching 3,000–3,500+ attendees.',
-        id: 'Membawakan materi kepemimpinan mahasiswa serta terlibat dalam perencanaan dan pelaksanaan acara kepemudaan nasional dengan 3.000–3.500+ peserta.'
+        en: 'Speaker at LKMM-TM POLBAN (2026); Pussenkav Regional Chairman at Brigade Community (2022–2025) and Event Staff at ARISE National GII for Jingle Wave & Tenacity (3,500+ participants, 2022–2024).',
+        id: 'Pemateri LKMM-TM POLBAN (2026); Ketua Pemuda Regional Pussenkav di Brigade Community (2022–2025) dan Staf Divisi Acara ARISE National GII untuk Jingle Wave & Tenacity (3.500+ peserta, 2022–2024).'
       }
     }
   ]

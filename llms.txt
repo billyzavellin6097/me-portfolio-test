@@ -2,11 +2,11 @@
 
 > Mechanical Design & Engineering Portfolio (Zero-Build Interactive CAD Showcase)
 
-Billy Christopher Zavellin is a D-IV Mechanical Design & Construction Engineering (TPKM) student at Politeknik Negeri Bandung (POLBAN), Indonesia (2024–2028). He serves as Chair of HMJTM POLBAN (2026–Present) and Laboratory Assistant (ASLAB) for 3D Printing & SKPI CAD (2025–Present).
+Billy Christopher Zavellin is a fifth-semester D-IV Mechanical Design & Construction Engineering (TPKM) student at Politeknik Negeri Bandung (POLBAN), Indonesia (Aug 2024 – Aug 2028, GPA 3.36 / 4.00 as of Jul 2026). He serves as Vice General Manager of Digital FABLAB POLBAN (Jun 2026 – Present; previously R&D 3D Printing Sep 2025 – Jun 2026) and Chairman of HMJTM POLBAN (Jan 2026 – Dec 2026).
 
 ## Identity & Public Contact
 - **Name:** Billy Christopher Zavellin
-- **Education:** D-IV Mechanical Design & Construction Engineering (TPKM), Politeknik Negeri Bandung (POLBAN), 2024–2028
+- **Education:** D-IV Mechanical Design & Construction Engineering (TPKM), Politeknik Negeri Bandung (POLBAN), Aug 2024 – Aug 2028 (GPA 3.36 / 4.00, 81 credits, Jul 2026 transcript)
 - **Location:** Bandung, Indonesia
 - **Email:** billyzavellin6097@gmail.com
 - **Live Portfolio:** https://billyzavellin6097.github.io/me-portfolio-test/
@@ -15,7 +15,7 @@ Billy Christopher Zavellin is a D-IV Mechanical Design & Construction Engineerin
 
 ## Key Pages
 - `index.html`: Main interactive 3D CAD portfolio featuring HUD navigation, SOLIDWORKS-style Feature Tree sidebar, Command Palette (`Ctrl+K`), bilingual toggle (EN/ID), Blueprint inspection mode, dark/light theme, and interactive Three.js `.STL` viewport.
-- `cv.html`: Printable, recruiter-ready CV / Resume page.
+- `cv.html`: Monochrome black, single-column ATS-friendly printable CV / Resume (2 pages max, A4).
 
 ## Verified Credentials & Awards
 
@@ -29,21 +29,28 @@ Verification portal: https://3dexperience.virtualtester.com/
 - **CSWA-Sustainability** (Certified SOLIDWORKS Associate — Sustainability): `C-6BV548YTPZ`
 - **CSWA-xMold** (Certified SOLIDWORKS Associate — xMold): `C-62Q53W8UVD`
 
-### Competition Recognition
-- **ISC 2026 Top 20 Finalist — Tool Design (Rank 14)**: Certificate `9101/UN50/A.A1/E/KM/2026`, issued by Universitas Bangka Belitung (International Student Competition 2026) for the Eco-Crush manual waste crusher tool design.
+### Competition Recognition & Honors
+- **ISC 2026 Top 20 Finalist — Tool Design (Rank 14)**: Certificate `9101/UN50/A.A1/E/KM/2026`, issued by Universitas Bangka Belitung (Oct–Nov 2026) for the 5-member team Eco-Crush manual waste crusher tool design.
+- **Beasiswa BENSIN Batch 5 Recipient**: Ikatan Alumni Mesin (IAM POLBAN), 2025 – 2026.
+- **Speaker, LKMM-TM**: Student leadership training at POLBAN, 2026.
 
 ## Featured Engineering Case Studies (5)
-1. **Eco-Crush: Multi-Container Manual Crusher** (`completed`, 2026) — Compact manual lever-press tool engineered for 240 ml–1.5 L PET bottles and metal cans, targeting ~80% waste volume reduction (~20% final volume). Includes SOLIDWORKS CAD assembly, ASTM D638-referenced empirical yield calculations, BOM/BOQ, S-Curve tracking, and functional prototype. Awarded Top 20 / Rank 14 at ISC 2026 (Tool Design).
-2. **Ring-5 Go-Kart Wheel Rim Failure Analysis** (`completed`, 2026) — Root-cause failure investigation following an ISO 5807 workflow, combining macro-fractography, OES spectrometry, Micro-Vickers hardness testing (57.8 HV), annotated optical metallography, and SOLIDWORKS CAD redesign (`Velg_Gokart_Ring5.SLDPRT`).
-3. **Reverse Engineering: Torsion Rig & 7-Part Mechanism** (`completed`, 2026) — Dual-scope reverse-engineering study: (a) PLA/ABS 3D-printed specimen torsion testing rig system architecture (Tree Diagram, Indented BOM, FFMP Matrix), and (b) 7-component Joyko CT-588 correction-tape gear mechanism reconstructed via Revopoint 3D scan → Geomagic/MeshLab mesh repair → SOLIDWORKS CAD → FDM 3D printing (`take-up-gear.stl`).
-4. **Closed-Loop PID Egg Incubator Controller & Enclosures** (`completed`, 2026) — Arduino UNO R3 temperature controller targeting 37.5 °C using Hardware Timer2 non-blocking AC phase-angle dimming (8,000 µs blanking window, 50% dimming floor) to avoid Timer1 conflicts with Pin D9 IRF520 MOSFET PWM fan control. Includes SHT31-D I2C (`0x44`) telemetry, RobotDyn TRIAC dimmer, 16×2 I2C LCD, 4×4 keypad, open-loop characterization (44.29 °C → 48.00 °C excursion; starting gains Kp 35–55 / Ki 0.5–1.5 / Kd 15–35), and two custom FDM enclosures (`arduino-case.stl`, `console-panel.stl`).
-5. **CAE Composite Prosthetic Running Blade (Class T61)** (`in-progress`, 2026) — **In Progress**: Ongoing orthotropic CFRP composite FEA study comparing J- vs. C-shaped blade biomechanics under ISO 10328 load angles (-15° / +20°), IPC World Para Athletics Rule 6.13 MASH constraints, and Classical Lamination Theory (CLT) with Tsai-Hill / Tsai-Wu failure criteria. Final numerical FEA contour plots and laminate optimization tables are pending convergence.
+1. **Eco-Crush: Multi-Container Manual Crusher** (`completed`, Sem. 4 Feb 2026 – Nov 2026) — 5-member team manual lever-press tool engineered for 240 ml–1.5 L PET bottles and metal cans, targeting ~80% waste volume reduction (~20% final volume). Includes SOLIDWORKS CAD assembly, ASTM D638-referenced empirical yield calculations, BOM/BOQ, S-Curve tracking, and functional prototype. Awarded Top 20 / Rank 14 at ISC 2026 (Tool Design).
+2. **Ring-5 Go-Kart Wheel Rim Failure Analysis** (`completed`, Sem. 5 Aug–Dec 2026) — Root-cause failure investigation of a Polykarting Polban aluminum rim (A356-T6) following an ISO 5807 workflow, combining macro-fractography, OES spectrometry, Micro-Vickers hardness testing (57.8 HV), NaOH-etched optical metallography, static/impact/drop-test FEA load checks, and SOLIDWORKS CAD redesign (`Velg_Gokart_Ring5.SLDPRT`).
+3. **Reverse Engineering: Torsion Rig & 7-Part Mechanism** (`completed`, Sem. 5 Aug–Dec 2026) — Dual-scope reverse-engineering study: (a) PLA/ABS 3D-printed specimen torsion testing rig system architecture (Tree Diagram, Indented BOM, FFMP Matrix), and (b) 7-component Joyko CT-588 correction-tape gear mechanism reconstructed via Revopoint 3D scan → Geomagic/MeshLab mesh repair → SOLIDWORKS CAD → FDM 3D printing (`take-up-gear.stl`).
+4. **Closed-Loop PID Egg Incubator Controller & Enclosures** (`completed`, Sem. 5 Aug–Dec 2026) — Arduino UNO R3 temperature controller targeting 37.5 °C using Hardware Timer2 non-blocking AC phase-angle dimming (8,000 µs blanking window, 50% dimming floor) to avoid Timer1 conflicts with Pin D9 IRF520 MOSFET PWM fan control. Includes SHT31-D I2C (`0x44`) telemetry, RobotDyn TRIAC dimmer, 16×2 I2C LCD, 4×4 keypad, open-loop characterization (44.29 °C → 48.00 °C excursion; starting gains Kp 35–55 / Ki 0.5–1.5 / Kd 15–35), and two custom FDM enclosures (`arduino-case.stl`, `console-panel.stl`).
+5. **CAE Composite Prosthetic Running Blade (Class T61)** (`in-progress`, Sem. 5 Aug 2026 – Present) — **In Progress**: Ongoing orthotropic CFRP composite FEA study comparing J- vs. C-shaped blade biomechanics under ISO 10328 load angles (-15° / +20°), IPC World Para Athletics Rule 6.13 MASH constraints, and Classical Lamination Theory (CLT) with Tsai-Hill / Tsai-Wu failure criteria. Final numerical FEA contour plots and laminate optimization tables are pending convergence.
 
-## Supporting Projects (4)
-1. **Crimping Pliers & Wire Stripper Assembly** (2025) — Multi-part SOLIDWORKS assembly, 2D fabrication drawings, and forging material/process study.
-2. **SOAPBOX 24 Ackermann Steering System** (2024) — Parametric SOLIDWORKS modeling of Ackermann steering geometry, knuckle brackets, tie rods, and rod-end assemblies.
-3. **Fermented Fish Feed Pellet Mixer-Extruder** (2025) — PKM 2025/2026 concept design integrating mixing and extrusion with capacity sizing and BOM planning.
-4. **Revopoint POP3 Turntable & SKPI CAD Support** (2026) — ASLAB 3D Printing initiative producing FDM rotary rings (`scanner-turntable.stl`), filament planning, and SKPI CAD mentoring (CSWA-MD & CSWPA-Sheet Metal).
+## Supporting Projects & Lab Experience (3)
+1. **Crimping Pliers & Wire Stripper Assembly** (Sem. 3, Aug–Dec 2025, Grade AB) — Multi-part SOLIDWORKS assembly, 2D fabrication drawings, and forging material/process study.
+2. **POLBAN Soapbox Team — Manufacturing Division** (Sem. 3, Aug–Oct 2025) — Workshop fabrication and mechanical assembly of the team soapbox car raced at Pasar Seni ITB, Sabuga ITB (Oct 18, 2025).
+3. **Revopoint POP3 Turntable, Outreach & SKPI CAD Training** (Digital FABLAB POLBAN, Sep 2025 – Present) — R&D 3D Printing (Sep 2025–Jun 2026): rotary turntable rings (`scanner-turntable.stl`) and Desa Ciwaruga community service training (Tinkercad & 3D printer maintenance). Vice GM (Jun 2026–Present): FDM filament planning and SKPI CAD training (CSWA-MD & CSWPA-Sheet Metal).
+
+## Organizations & Non-Profit Community Work
+- **HMJTM POLBAN**: Chairman (Jan 2026 – Dec 2026).
+- **MPM Kema POLBAN**: Staff, BUU Commission (Jan 2025 – Dec 2026).
+- **Brigade Community (GII Youth Ministry)**: Pussenkav Regional Chairman of Youth Department (2022 – 2025).
+- **ARISE National GII Youth Department**: Event Division Staff (2022 – 2024; Jingle Wave & Tenacity, 3,500+ participants).
 
 ## Live Interactive `.STL` 3D Models (4)
 - `assets/models/eco-crush-assy.stl` (2.6 MB) — Full SOLIDWORKS mechanical assembly (`Assem Press Botol`) of the Eco-Crush manual bottle & can crusher.

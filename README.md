@@ -3,7 +3,7 @@
 Website portofolio statis (*modular zero-build*, tanpa Node.js atau bundler) bergaya **Precision CAD Studio** dengan fitur:
 - **SOLIDWORKS-style Feature Tree** (`Billy_Portfolio.SLDASM`) + *scroll-spy* & *mobile drawer*
 - **Interactive 3D `.STL` Viewport** untuk 4 model CAD nyata (`assets/models/*.stl`)
-- **Deep-Link Case Study Drawer** (`#project/<slug>`) untuk 5 proyek unggulan & 4 proyek pendukung
+- **Deep-Link Case Study Drawer** (`#project/<slug>`) untuk 5 proyek unggulan & 3 proyek pendukung
 - **Evidence-Linked Skill Matrix** (klik keahlian untuk menyorot bukti proyek terkait)
 - **Blueprint Inspection Mode**, koordinat kursor *live*, **Command Palette** (`Ctrl/Cmd+K`), & tema Dark/Light
 - **Dwibahasa (EN / ID)** dengan penyimpanan preferensi otomatis di `localStorage`
