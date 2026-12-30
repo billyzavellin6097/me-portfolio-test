@@ -366,20 +366,7 @@ export const PROFILE_DATA = {
       }
     },
     {
-      period: { en: 'Aug 2024 – Aug 2028', id: 'Agu 2024 – Agu 2028' },
-      category: { en: 'Education', id: 'Pendidikan' },
-      title: {
-        en: 'D-IV Mechanical Design & Construction Engineering (TPKM)',
-        id: 'D-IV Teknik Perancangan dan Konstruksi Mesin (TPKM)'
-      },
-      org: 'Politeknik Negeri Bandung (POLBAN)',
-      description: {
-        en: 'GPA 3.36 / 4.00 (81 credits, Jul 2026 transcript). Coursework covers CAD, CAE/FEA, Failure Analysis, Reverse Engineering, CNC/CAM, Heat Transfer, Mechatronics, and Design Projects 1–2.',
-        id: 'IPK 3,36 / 4,00 (81 SKS, transkrip Jul 2026). Mata kuliah mencakup CAD, CAE/FEA, Analisis Kegagalan, Reverse Engineering, CNC/CAM, Perpindahan Panas, Mekatronika, dan Proyek Perancangan 1–2.'
-      }
-    },
-    {
-      period: { en: '2025 – 2026', id: '2025 – 2026' },
+      period: { en: '2026 – 2027', id: '2026 – 2027' },
       category: { en: 'Scholarship', id: 'Beasiswa' },
       title: {
         en: 'Beasiswa BENSIN Batch 5 Recipient',
@@ -392,16 +379,29 @@ export const PROFILE_DATA = {
       }
     },
     {
-      period: { en: '2022 – 2026', id: '2022 – 2026' },
-      category: { en: 'Outreach & Non-Profit', id: 'Edukasi & Non-Profit' },
+      period: { en: '2026', id: '2026' },
+      category: { en: 'Speaking', id: 'Pemateri' },
       title: {
-        en: 'LKMM-TM Speaker (2026) & Community Youth Leadership',
-        id: 'Pemateri LKMM-TM (2026) & Komunitas Pemuda (Non-Profit)'
+        en: 'Speaker — LKMM-TM',
+        id: 'Pemateri — LKMM-TM'
       },
-      org: 'POLBAN / Brigade Community / ARISE GII',
+      org: 'Politeknik Negeri Bandung (POLBAN)',
       description: {
-        en: 'Speaker at LKMM-TM POLBAN (2026); Pussenkav Regional Chairman at Brigade Community (2022–2025) and Event Staff at ARISE National GII for Jingle Wave & Tenacity (3,500+ participants, 2022–2024).',
-        id: 'Pemateri LKMM-TM POLBAN (2026); Ketua Pemuda Regional Pussenkav di Brigade Community (2022–2025) dan Staf Divisi Acara ARISE National GII untuk Jingle Wave & Tenacity (3.500+ peserta, 2022–2024).'
+        en: 'Speaker at the 2026 intermediate student leadership training (LKMM-TM) at Politeknik Negeri Bandung.',
+        id: 'Pemateri pada Latihan Keterampilan Manajemen Mahasiswa Tingkat Menengah (LKMM-TM) 2026 di Politeknik Negeri Bandung.'
+      }
+    },
+    {
+      period: { en: '2022 – 2025', id: '2022 – 2025' },
+      category: { en: 'Non-Profit', id: 'Non-Profit' },
+      title: {
+        en: 'Community Youth Leadership (Non-Profit)',
+        id: 'Kepemimpinan Komunitas Pemuda (Non-Profit)'
+      },
+      org: 'Brigade Community / ARISE National GII',
+      description: {
+        en: 'Pussenkav Regional Chairman at Brigade Community (2022–2025) and Event Staff at ARISE National GII for Jingle Wave & Tenacity (3,500+ participants, 2022–2024).',
+        id: 'Ketua Pemuda Regional Pussenkav di Brigade Community (2022–2025) dan Staf Divisi Acara ARISE National GII untuk Jingle Wave & Tenacity (3.500+ peserta, 2022–2024).'
       }
     }
   ]

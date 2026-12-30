@@ -91,14 +91,14 @@ export const FEATURED_PROJECTS = [
     category: { en: 'Failure Analysis · Metallurgy', id: 'Analisis Kegagalan · Metalurgi' },
     badge: { en: 'ISO 5807 Workflow', id: 'Alur ISO 5807' },
     title: {
-      en: 'Ring-5 Go-Kart Wheel Rim Failure Analysis',
-      id: 'Analisis Kegagalan Velg Go-Kart Ring-5'
+      en: 'Go-Kart Wheel Rim Failure Analysis',
+      id: 'Analisis Kegagalan Velg Go-Kart'
     },
     tagline: {
       en: 'Root-cause investigation combining fractography, OES spectrometry, Micro-Vickers testing, metallography, and CAD redesign.',
       id: 'Investigasi akar masalah melalui fraktografi, spektrometri OES, uji Micro-Vickers, metalografi, dan desain ulang CAD.'
     },
-    coverImage: './assets/img/gokart-metallography.jpg',
+    coverImage: './assets/img/gokart-cover.jpg',
     hasLive3dCover: false,
     hasOngoingPlaceholder: false,
     cadModelId: 'velg-gokart-ring5',
@@ -240,7 +240,7 @@ export const FEATURED_PROJECTS = [
       en: 'Non-blocking Timer2 AC phase-angle dimmer, SHT31-D telemetry, MOSFET fan PWM, and custom FDM enclosures.',
       id: 'Dimmer fase AC Timer2 non-blocking, telemetri SHT31-D, kipas PWM MOSFET, serta casing FDM kustom.'
     },
-    coverImage: './assets/img/pid-wiring.jpg',
+    coverImage: './assets/img/pid-cover.jpg',
     hasLive3dCover: false,
     hasOngoingPlaceholder: false,
     cadModelId: 'inkubator-assy-v3',
@@ -288,10 +288,10 @@ export const FEATURED_PROJECTS = [
         }
       },
       {
-        src: './assets/img/pid-cad-preview.png',
+        src: './assets/img/pid-cover.jpg',
         caption: {
-          en: 'CAD preview of the custom 3D-printable Arduino UNO R3 enclosure and front control console.',
-          id: 'Pratinjau CAD casing Arduino UNO R3 dan konsol panel depan siap cetak 3D.'
+          en: 'V3 3D CAD assembly render of the PID egg incubator showing the top-roof fan/lamp housing, front keypad & LCD console, Arduino UNO R3 case, and vented PSU/AC shrouds.',
+          id: 'Render 3D CAD assembly V3 inkubator telur PID menampilkan kipas/dudukan lampu di atap, konsol keypad & LCD depan, casing Arduino UNO R3, dan dua pelindung berventilasi PSU/AC.'
         }
       }
     ]
